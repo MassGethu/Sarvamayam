@@ -21,7 +21,7 @@ All the numbers, including the ones where we lose, are in [results](docs/results
 You'll need Python 3.11. This runs the app on a small sample with made-up results, so you can click around without downloading the big models.
 
 ```bash
-git clone https://github.com/MassGethu/Echo.git canopy && cd canopy
+git clone https://github.com/MassGethu/Sarvamayam.git canopy && cd canopy
 python3.11 -m venv .venv-core
 source .venv-core/bin/activate
 pip install -r requirements-core.txt

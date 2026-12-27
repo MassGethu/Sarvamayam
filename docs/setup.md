@@ -3,7 +3,7 @@
 Needs Python 3.11. This runs the app on small sample data, with made-up decisions that are clearly marked.
 
 ```bash
-git clone https://github.com/MassGethu/Echo.git canopy && cd canopy
+git clone https://github.com/MassGethu/Sarvamayam.git canopy && cd canopy
 python3.11 -m venv .venv-core
 .venv-core/bin/pip install -r requirements-core.txt
 .venv-core/bin/python -m scripts.data.make_smoke
