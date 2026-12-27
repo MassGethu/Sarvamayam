@@ -2,6 +2,8 @@
 
 **Wildlife AI that admits when it doesn't know.**
 
+**[Try the demo](https://massgethu.github.io/Sarvamayam/)**: pick a photo or a sound and see what it says. It shows saved results from the real models.
+
 Show most animal-recognition models something they've never seen and they'll confidently give you the wrong name. We wanted one that would just say "I don't know this one."
 
 Give Canopy a camera-trap photo or a sound recording and it tells you one of four things: it knows the species, it doesn't recognise the animal, it's only noise, or it can't be sure. Then it groups the animals it didn't recognise, so you can spot something that keeps turning up.
@@ -16,7 +18,7 @@ Mostly! We hid ten species from training and tested on them. Canopy gave a wrong
 
 All the numbers, including the ones where we lose, are in [results](docs/results.md).
 
-## Try it
+## Run it yourself
 
 You'll need Python 3.11. This runs the app on a small sample with made-up results, so you can click around without downloading the big models.
 
