@@ -1,6 +1,11 @@
 {% extends "explorer/base.html" %}{% load static %}
-{% block title %}Check a file, Canopy{% endblock %}
+{% block title %}{% if demo %}Canopy: wildlife AI that admits when it doesn't know{% else %}Check a file, Canopy{% endif %}{% endblock %}
 {% block main %}
+{% if demo %}
+<section class="lead"><h1>Does Canopy know this animal?</h1><p>Most wildlife AI always names something, even when it has never seen the animal. Canopy can say it doesn't know. Pick a photo or a sound and see what it says.</p></section>
+<ul class="picks">{% for e in demo.examples %}<li><a href="{{ e.url }}"><img src="{{ e.thumb }}" alt=""><b>{{ e.title }}</b><span>{{ e.kind }}</span></a></li>{% endfor %}</ul>
+<section class="block"><h2>Then look around</h2><div class="page-actions"><a class="button main" href="{% url 'map' data.id %}{{ demo.first_case }}">See what it grouped by itself</a><a class="button" href="{% url 'evaluation' data.id %}">Check how well it does</a></div></section>
+{% else %}
 <section class="lead"><h1>Check a recording or a photo</h1><p>See what matches the <b>{{ data.id }}</b> reference set and why.</p></section>
 <form class="send upload-sheet" id="upload" method="post" enctype="multipart/form-data">{% csrf_token %}
   <label class="drop" id="drop"><b id="chosen">Choose a file, or drop it here</b><span>Sound: wav, mp3, flac, ogg. Photo: jpg, png. Up to {{ max_mb }} MB.</span>
@@ -9,5 +14,6 @@
   <button class="button main" type="submit">Check this file</button>
 </form>
 {% if recent %}<section class="block"><h2>Checked before</h2><ul class="recent">{% for u in recent %}<li><a href="{% url 'upload_result' data.id u.id %}">{{ u.name }}</a></li>{% endfor %}</ul></section>{% endif %}
+{% endif %}
 {% endblock %}
-{% block scripts %}<script src="{% static 'explorer/upload.js' %}"></script>{% endblock %}
+{% block scripts %}{% if not demo %}<script src="{% static 'explorer/upload.js' %}"></script>{% endif %}{% endblock %}

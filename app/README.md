@@ -43,3 +43,7 @@ Check a file:
 Not built: few-shot learning, evaluation plots.
 
 Fonts are in `explorer/static/explorer/fonts/`, from Google Fonts under the SIL Open Font Licence (texts beside them).
+
+## The website
+
+`python -m scripts.build_site --results <folder with artifacts/ and data/>` saves every page as a plain file in `site/` (not in Git). It is read-only, shows saved results and credits every photo and recording. `explorer/demo.py` holds its settings. The built files go on the `gh-pages` branch.

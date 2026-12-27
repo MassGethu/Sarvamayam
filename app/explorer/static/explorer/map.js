@@ -160,13 +160,13 @@
     return best;
   };
   canvas.onpointermove = e => {
-    const p = find(e); tip.hidden = !p; canvas.style.cursor = p ? 'pointer' : '';
+    const p = find(e); tip.hidden = !p; canvas.style.cursor = p?.id ? 'pointer' : '';
     if (!p) return;
     tip.textContent = p.category === 'KNOWN' ? p.species : { UNFAMILIAR: 'Unfamiliar', NOISE: 'Noise', AMBIGUOUS: 'Unclear' }[p.category] || 'No decision';
     tip.style.left = p.u * W + 'px'; tip.style.top = p.v * H + 'px';
   };
   canvas.onpointerleave = () => { tip.hidden = true; };
-  canvas.onclick = e => { const p = find(e); if (p) location.href = data.unitUrl.replace('UNIT', encodeURIComponent(p.id)); };
+  canvas.onclick = e => { const p = find(e); if (p?.id) location.href = data.unitUrl.replace('UNIT', encodeURIComponent(p.id)); };
 
   const show = () => { layout(); draw(); name(); };
   const still = matchMedia('(prefers-reduced-motion: reduce)').matches;

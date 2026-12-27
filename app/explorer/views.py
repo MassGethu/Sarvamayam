@@ -3,6 +3,7 @@ from __future__ import annotations
 
 from collections import Counter
 
+from django.conf import settings
 from django.http import Http404, HttpResponse, JsonResponse
 from django.shortcuts import redirect, render
 from django.urls import reverse
@@ -86,6 +87,9 @@ def inspector(request, dataset_id: str, unit_id: str | None = None):
     units = data.units()
     wanted = request.GET.get("show", "")
     queue = units[units["category"] == wanted] if wanted in CATEGORIES else units
+    demo = settings.CANOPY_DEMO
+    if demo and not data.reference:
+        queue = queue[queue["unit_id"].isin(demo.unit_ids)]
     if unit_id is None:
         if wanted not in CATEGORIES and (units["category"] == "UNFAMILIAR").any():
             return redirect(f"{reverse('inspector', args=[data.id])}?show=UNFAMILIAR")
@@ -108,6 +112,8 @@ def inspector(request, dataset_id: str, unit_id: str | None = None):
     }
     if unit:
         context.update(_evidence(data, units, unit))
+        if demo:
+            context.update(credit=demo.credit(context["obs"]), truth=demo.truth(data.id, unit_id))
     return _page(request, "inspector", data, "inspector", **context)
 
 
@@ -172,6 +178,10 @@ def discovery_map(request, dataset_id: str):
         "justConfirmed": request.GET.get("new") == "1",
         "unitUrl": reverse("unit", args=[data.id, "UNIT"]),
     }
+    if demo := settings.CANOPY_DEMO:  # dots without a page cannot be opened
+        for point in picture["points"]:
+            point.update(x=round(point["x"], 3), y=round(point["y"], 3),
+                         id=point["id"] if point["id"] in demo.unit_ids else None)
     return _page(request, "map", data, "map", cases=cases, chosen=chosen, picture=picture, space=space,
                  spaces=[(s, SPACE_NAMES[s]) for s in spaces], error=request.GET.get("error"))
 
@@ -327,7 +337,7 @@ def upload(request, dataset_id: str):
             return redirect("upload_result", data.id, uploads.receive(data.cfg, request.FILES.get("file")))
         except uploads.InferError as problem:
             error = str(problem)
-    else:
+    elif not settings.CANOPY_DEMO:
         uploads.warm_up(data.cfg)
     page = _page(request, "upload", data, "upload", error=error, recent=uploads.recent(data.cfg),
                  accept=",".join(uploads.SUFFIXES), max_mb=uploads.MAX_MB)

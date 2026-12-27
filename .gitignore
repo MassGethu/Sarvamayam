@@ -1,6 +1,7 @@
 # data and outputs (top level only: scripts/data/ and tests/data/ are code)
 /data/
 /artifacts/
+/site/
 models_cache/
 *.npy
 *.joblib

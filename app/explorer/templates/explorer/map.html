@@ -24,7 +24,8 @@
     {% endif %}
     {% if chosen.next_step %}<p class="case-next"><b>Next step</b> {{ chosen.next_step }}</p>{% endif %}
     <div class="thumbs">{% for u in chosen.representatives %}<a href="{% url 'unit' data.id u %}" aria-label="Example {{ forloop.counter }}"><img src="{% url 'thumb' data.id u %}" alt="" loading="lazy"></a>{% endfor %}</div>
-    {% if not action %}
+    {% if demo %}<p class="quiet">In the full app, a person names this pattern or sets it aside here, with a reason.</p>
+    {% elif not action %}
     {% if error %}<p class="error" role="alert">A confirmed pattern needs a name, and every decision needs a reason.</p>{% endif %}
     {% for c in chosen.contradictions %}<p class="error">{{ c }}</p>{% endfor %}
     <form method="post" class="decide" action="{% url 'decide_case' data.id chosen.case_id 'confirm' %}">{% csrf_token %}

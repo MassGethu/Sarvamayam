@@ -1,0 +1,9 @@
+{% extends "explorer/base.html" %}
+{% block title %}Credits, Canopy{% endblock %}
+{% block main %}
+<section class="lead"><h1>Photo and sound credits</h1><p>Every photo and recording on this site was shared by someone under an open licence. We cropped and resized photos, cut and converted recordings, and drew the sound pictures from them. Those copies keep the licence of the original.</p></section>
+<section class="block"><div class="scroll" tabindex="0" role="region" aria-label="Credits">
+<table><thead><tr><th scope="col">File</th><th scope="col">Shows</th><th scope="col">By</th><th scope="col">Licence</th></tr></thead>
+<tbody>{% for c in used %}<tr><td><a href="{{ c.source_url }}">{{ c.file }}</a></td><td>{{ c.label }}</td><td>{{ c.author }}</td><td><a href="{{ c.license_url }}">{{ c.license }}</a></td></tr>{% endfor %}</tbody></table>
+</div></section>
+{% endblock %}

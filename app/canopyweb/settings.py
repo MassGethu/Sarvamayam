@@ -33,7 +33,7 @@ ROOT_URLCONF = "canopyweb.urls"
 TEMPLATES = [{
     "BACKEND": "django.template.backends.django.DjangoTemplates",
     "APP_DIRS": True,
-    "OPTIONS": {"context_processors": ["django.template.context_processors.request"]},
+    "OPTIONS": {"context_processors": ["django.template.context_processors.request", "explorer.demo.context"]},
 }]
 # Holds only what a person does in the app. Results stay in artifact files.
 DATABASES = {"default": {"ENGINE": "django.db.backends.sqlite3", "NAME": APP_DIR / "actions.sqlite3"}}
@@ -43,6 +43,7 @@ USE_TZ = True
 TIME_ZONE = "Asia/Kolkata"
 
 CANOPY_REPO = REPO
+CANOPY_DEMO = None  # an explorer.demo.Demo while scripts/build_site.py renders the read-only website
 CANOPY_CONFIGS = REPO / "configs"
 CANOPY_ARTIFACTS = REPO / "artifacts"
 GHOST_DATASET = os.environ.get("CANOPY_GHOST_DATASET", "ghost_v1")
