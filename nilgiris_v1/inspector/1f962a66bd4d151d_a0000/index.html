@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unfamiliar, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../../">Try it</a>
+    <a href="../../../nilgiris_v1/">Overview</a>
+    <a href="../../../nilgiris_v1/inspector/" aria-current="page">Inspector</a>
+    <a href="../../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../../nilgiris_v1/evaluation/">Evaluation</a>
+    
+    <a href="../../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="inspector">
+
+<section class="lead verdict UNFAMILIAR">
+  <div class="verdict-meta">
+    <span class="verdict-tag">Unfamiliar</span>
+    <span><b>Confidence</b> <span class="num">0.13</span></span>
+  </div>
+  <h1>Unfamiliar to our reference set</h1>
+  <p>Classifier probability is low and the unit is distant from known references.</p>
+  
+</section>
+<div class="tools">
+  <nav class="filters" aria-label="Show"><a href="../../../nilgiris_v1/inspector/1f962a66bd4d151d_a0000/" aria-current="true">All</a><a href="../../../nilgiris_v1/inspector/known/">Known</a><a href="../../../nilgiris_v1/inspector/unfamiliar/">Unfamiliar</a><a href="../../../nilgiris_v1/inspector/noise/">Noise</a><a href="../../../nilgiris_v1/inspector/ambiguous/">Ambiguous</a></nav>
+  <div class="step"><span class="num">39 of 240</span>
+    <a id="previous" href="../../../nilgiris_v1/inspector/c8ed90d43befef3b_a0004/">Previous</a>
+    <a id="next" href="../../../nilgiris_v1/inspector/4a2dfc527af63043_a0000/">Next</a></div>
+</div>
+
+
+
+<figure class="strip" id="strip" data-clip="../../../media/4ba1ab254bebb57b.mp3" data-span="0.000 27.432" data-from="0.000">
+  <div class="paper">
+    <i class="marker UNFAMILIAR" style="left:0.000%;width:18.227%"></i>
+    <img src="../../../media/b29249b228900710.webp" alt="Spectrogram of the recording. The marked stretch is the one being judged.">
+    <a class="tab UNFAMILIAR" style="left:0.000%;width:9.113%" href="../../../nilgiris_v1/inspector/1f962a66bd4d151d_a0000/" aria-label="Sound at 0.0 seconds" aria-current="true"></a><a class="tab UNFAMILIAR" style="left:9.113%;width:9.113%"  aria-label="Sound at 2.5 seconds"></a><a class="tab UNFAMILIAR" style="left:18.227%;width:9.113%"  aria-label="Sound at 5.0 seconds"></a><a class="tab UNFAMILIAR" style="left:27.340%;width:9.113%"  aria-label="Sound at 7.5 seconds"></a><a class="tab UNFAMILIAR" style="left:36.454%;width:9.113%"  aria-label="Sound at 10.0 seconds"></a><a class="tab UNFAMILIAR" style="left:45.567%;width:9.113%"  aria-label="Sound at 12.5 seconds"></a><a class="tab UNFAMILIAR" style="left:54.681%;width:9.113%"  aria-label="Sound at 15.0 seconds"></a><a class="tab UNFAMILIAR" style="left:63.794%;width:9.113%"  aria-label="Sound at 17.5 seconds"></a><a class="tab UNFAMILIAR" style="left:72.908%;width:9.113%"  aria-label="Sound at 20.0 seconds"></a><a class="tab UNFAMILIAR" style="left:82.021%;width:17.979%"  aria-label="Sound at 22.5 seconds"></a>
+    <i class="playhead" hidden></i>
+  </div>
+  <figcaption><span class="num">0.0 s</span><button id="play" class="button" type="button">Play</button><span class="num">27.4 s</span></figcaption>
+</figure>
+
+
+<div class="evidence">
+  <section>
+    <h2>What pushed the decision</h2>
+    <ul class="bars signed"><li><span>probe</span><i class="" style="width:69.4%"></i><span class="num">0.59</span></li><li><span>distance</span><i class="" style="width:79.0%"></i><span class="num">0.67</span></li><li><span>quality</span><i class="" style="width:100.0%"></i><span class="num">0.85</span></li><li><span>noise</span><i class="" style="width:1.1%"></i><span class="num">0.01</span></li></ul>
+    <p class="quiet">A negative score counts against a match.</p>
+  </section>
+  <section>
+    <h2>Checks it went through</h2>
+    <table><thead><tr><th>Check</th><th>Value</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>quality</td><td class="num">0.85</td><td class="num">0.00</td><td>passed</td></tr><tr><td>noise_high</td><td class="num">0.01</td><td class="num">0.38</td><td><b class="stop">stopped</b></td></tr><tr><td>biological_evidence</td><td class="num">0.01</td><td class="num">0.38</td><td>passed</td></tr><tr><td>known_probability</td><td class="num">0.59</td><td class="num">0.68</td><td><b class="stop">stopped</b></td></tr><tr><td>known_margin</td><td class="num">0.35</td><td class="num">0.00</td><td>passed</td></tr><tr><td>known_distance</td><td class="num">0.67</td><td class="num">0.67</td><td><b class="stop">stopped</b></td></tr><tr><td>unfamiliar_probability</td><td class="num">0.59</td><td class="num">0.68</td><td>passed</td></tr><tr><td>unfamiliar_distance</td><td class="num">0.67</td><td class="num">0.67</td><td>passed</td></tr><tr><td>animal_detection</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>What the models measured</h2>
+    <dl>
+    <dt>Chance it is noise</dt><dd>0.01</dd>
+    <dt>Quality</dt><dd>0.85</dd>
+    <dt>Model's first guesses</dt><dd>Cinnyris jugularis</dd><dt></dt><dd>Cinnyris asiaticus</dd><dt></dt><dd>Prinia subflava</dd></dl>
+    <p class="quiet">Raw guesses from a ready-made model, not our decision.</p>
+  </section>
+  <section>
+    <h2>Where it came from</h2>
+    <dl><dt>File</dt><dd>audio/audio/Leptocoma zeylonica/XC297268.flac</dd>
+    <dt>Labelled as</dt><dd>Leptocoma zeylonica</dd>
+    <dt>Site</dt><dd>Auroville, Villupuram, Tamil Nadu</dd>
+    <dt>Time</dt><dd>2013-08-06 10:00:00</dd>
+    <dt>Habitat</dt><dd>not recorded</dd>
+    <dt>Fits this place and time</dt><dd>not enough data</dd>
+    <dt>Credit</dt><dd><a href="https://xeno-canto.org/297268">Chloé</a>, <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a></dd></dl>
+  </section>
+</div>
+<section class="block"><h2>Closest known examples</h2><div class="thumbs"><a ><img src="../../../media/48b0b6ae8d1f80d7.webp" alt="" loading="lazy"><span>Motacilla maderaspatensis</span></a><a ><img src="../../../media/56121c7dc48f5c49.webp" alt="" loading="lazy"><span>Prinia socialis</span></a><a ><img src="../../../media/f448a1c3b9b7ef51.webp" alt="" loading="lazy"><span>Prinia socialis</span></a></div></section>
+<section class="block"><h2>Others in this group</h2><div class="thumbs small"><a href="../../../nilgiris_v1/inspector/b7160292134c94d8_a0002/" aria-label="audio 1"><img src="../../../media/460b553b5eb6678e.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/48e25f8af24dc9cf_a0000/" aria-label="audio 2"><img src="../../../media/aa24f84a529f989e.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/48e25f8af24dc9cf_a0004/" aria-label="audio 3"><img src="../../../media/f0dba5a9fb418841.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/48e25f8af24dc9cf_a0014/" aria-label="audio 4"><img src="../../../media/65172a57b525047d.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/64e0df28be7351cc_a0000/" aria-label="audio 5"><img src="../../../media/bc7fb78b6c6b27a1.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/ddae5fc2b8829f9a_a0005/" aria-label="audio 6"><img src="../../../media/968f13e42eea6b1f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/708542ebed94f3da_a0000/" aria-label="audio 7"><img src="../../../media/c7cd0577766abad0.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/708542ebed94f3da_a0002/" aria-label="audio 8"><img src="../../../media/39da26622d94000b.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/466e9746fc3adbe0_a0000/" aria-label="audio 9"><img src="../../../media/4c69b67e5880449e.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/8ff25b27ebad6ff5_a0008/" aria-label="audio 10"><img src="../../../media/c380c411d1b6714e.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/4c2776f42ecf7ff2_a0007/" aria-label="audio 11"><img src="../../../media/c55e5dbe211f62b4.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0aa5507f0ef54121_a0001/" aria-label="audio 12"><img src="../../../media/26ee333b859e23bb.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/16c6717424f50841_a0005/" aria-label="audio 13"><img src="../../../media/e303587d2b0f7e2f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0e3c09251bcdc84b_a0000/" aria-label="audio 14"><img src="../../../media/47928f0c14047c7a.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/c6f0891e57d982cf_a0003/" aria-label="audio 15"><img src="../../../media/385ad68c1d4181be.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/820a8c30baa9d04e_a0001/" aria-label="audio 16"><img src="../../../media/c4b4981406221b4c.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/641e39ec6bee5f46_a0002/" aria-label="audio 17"><img src="../../../media/ec51106b6ed94761.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/5d5ea3d31e7e3615_a0000/" aria-label="audio 18"><img src="../../../media/b786522f8222f211.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/10039c09d6ee32bf_a0000/" aria-label="audio 19"><img src="../../../media/072f36394d322a6f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/708fcafde1ed5f8a_a0000/" aria-label="audio 20"><img src="../../../media/44d217d659490be2.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/03a8294ce3cf0c63_a0016/" aria-label="audio 21"><img src="../../../media/8b87769ae04b8384.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/07a2eac368c8487f_a0000/" aria-label="audio 22"><img src="../../../media/dc3ec867879d03a4.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/2f9535862c475a2f_a0000/" aria-label="audio 23"><img src="../../../media/a318f96b29bc6006.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/5267288176956b24_a0004/" aria-label="audio 24"><img src="../../../media/68ab105380a17bb0.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/667a7543b9f6be37_a0000/" aria-label="audio 25"><img src="../../../media/a5fe65a1506c9a34.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/427cb267dee85531_a0002/" aria-label="audio 26"><img src="../../../media/510c0eba35fa9705.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/40c38b130cc27c78_a0000/" aria-label="audio 27"><img src="../../../media/a09cfc2376547a6a.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/736b6e685817228e_a0021/" aria-label="audio 28"><img src="../../../media/92edd17e4931507a.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/4d0d758b8706941d_a0000/" aria-label="audio 29"><img src="../../../media/ec9a223299b907bb.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/c8ed90d43befef3b_a0004/" aria-label="audio 30"><img src="../../../media/2b9c2d86de7367f9.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/1f962a66bd4d151d_a0000/" aria-current="true" aria-label="audio 31"><img src="../../../media/25c8f149af69a889.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/4a2dfc527af63043_a0000/" aria-label="audio 32"><img src="../../../media/a2cecb9ef753174a.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0dde73ef26768ebb_a0000/" aria-label="audio 33"><img src="../../../media/74a866b54c2b78db.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/aec0175d6454e94e_a0003/" aria-label="audio 34"><img src="../../../media/687303f1dca59b70.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/20b1cce511467c1e_a0019/" aria-label="audio 35"><img src="../../../media/1c4ba2538b3fce08.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/2b1292d26f770537_a0000/" aria-label="audio 36"><img src="../../../media/5d4aef5f7170cc63.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0b77228d4115ba15_a0003/" aria-label="audio 37"><img src="../../../media/28acc6e1e5eaf5ee.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/225e2ceec90bd061_a0010/" aria-label="audio 38"><img src="../../../media/815ca27da620ee05.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/50643d8ae81df1f2_a0001/" aria-label="audio 39"><img src="../../../media/295e4ebbcf8c553f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/77bfe9b41dab730c_a0010/" aria-label="audio 40"><img src="../../../media/3fde3f6f480fc3d8.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/51909bba4b83e904_a0000/" aria-label="audio 41"><img src="../../../media/b95036cdad9d192a.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0d6970e4118d00c5_a0002/" aria-label="audio 42"><img src="../../../media/061a3fd37aaf2320.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/c3d7ccd398e3998a_a0000/" aria-label="audio 43"><img src="../../../media/0d178b5c87508195.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/c96249a6040dadee_a0004/" aria-label="audio 44"><img src="../../../media/d46eb17c558ebfe7.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/924e15e94f98c492_a0000/" aria-label="audio 45"><img src="../../../media/414564e66b6ea364.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/03c598a59965347e_a0000/" aria-label="audio 46"><img src="../../../media/568da231c69d2eea.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/03c598a59965347e_a0012/" aria-label="audio 47"><img src="../../../media/19b6db3e62541ac2.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/82ee1dd5c53de44f_a0008/" aria-label="audio 48"><img src="../../../media/17e20b602aaa6fd6.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/0dfe1c2db054ec86_a0000/" aria-label="audio 49"><img src="../../../media/29e0ffc68c85cd87.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/f759adf4c3f8c26b_a0000/" aria-label="audio 50"><img src="../../../media/5909af3f2881b59d.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/23048db4ed19d30f_a0000/" aria-label="audio 51"><img src="../../../media/068ad1eeb289c359.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/4f75949086f1faed_a0000/" aria-label="audio 52"><img src="../../../media/de4b4aaeea67886b.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/41be1a39331dd43a_a0000/" aria-label="audio 53"><img src="../../../media/329971de27e07b39.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/898a0d19b70dc7f6_a0005/" aria-label="audio 54"><img src="../../../media/1dcafb658e57511f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/f1947209aa80fd6a_a0014/" aria-label="audio 55"><img src="../../../media/c41ecd4363fe2c9f.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/1052a0f9bef7db37_a0003/" aria-label="audio 56"><img src="../../../media/e665be061320d0f6.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/3322d572c741c947_a0003/" aria-label="audio 57"><img src="../../../media/fc26b6b01ebeb809.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/5b698fe7d53d760f_a0004/" aria-label="audio 58"><img src="../../../media/815dddfa4030b0b3.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/61a18a6218acfccb_a0000/" aria-label="audio 59"><img src="../../../media/0cb099df25983cb6.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1/inspector/2e654b13f6fad35f_a0002/" aria-label="audio 60"><img src="../../../media/c7bc40a18e49f134.webp" alt="" loading="lazy"></a></div></section>
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../../credits/">Photo and sound credits</a></p></footer>
+<script src="../../../static/explorer/inspector.js"></script>
+</body>
+</html>

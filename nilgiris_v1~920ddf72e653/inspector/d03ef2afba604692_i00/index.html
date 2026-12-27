@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unfamiliar, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../../" aria-current="page">Try it</a>
+    <a href="../../../nilgiris_v1/">Overview</a>
+    <a href="../../../nilgiris_v1/inspector/">Inspector</a>
+    <a href="../../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../../nilgiris_v1/evaluation/">Evaluation</a>
+    
+    <a href="../../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="inspector">
+
+<section class="lead verdict UNFAMILIAR">
+  <div class="verdict-meta">
+    <span class="verdict-tag">Unfamiliar</span>
+    <span><b>Confidence</b> <span class="num">0.20</span></span>
+  </div>
+  <h1>Unfamiliar to our reference set</h1>
+  <p>Classifier probability is below the known-match threshold.</p>
+  <p class="truth"><b>What it really is</b> A wild dog (dhole). We kept this species out of training on purpose.</p>
+</section>
+<div class="tools"><p>Compared with <b>nilgiris_v1</b></p><div class="step"><a href="../../../">Try another one</a></div></div>
+
+
+
+
+<figure class="photo"><div><img src="../../../media/9b130d1c77f6dfd7.webp" alt="Camera-trap photo being judged"><i class="box" style="left:21.127%;top:18.185%;width:64.463%;height:78.297%"></i></div></figure>
+
+
+<div class="evidence">
+  <section>
+    <h2>What pushed the decision</h2>
+    <ul class="bars signed"><li><span>probe</span><i class="" style="width:100.0%"></i><span class="num">0.57</span></li><li><span>distance</span><i class="" style="width:33.7%"></i><span class="num">0.19</span></li><li><span>quality</span><i class="" style="width:81.7%"></i><span class="num">0.46</span></li></ul>
+    <p class="quiet">A negative score counts against a match.</p>
+  </section>
+  <section>
+    <h2>Checks it went through</h2>
+    <table><thead><tr><th>Check</th><th>Value</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>animal_detection</td><td class="num"></td><td class="num"></td><td>passed</td></tr><tr><td>quality</td><td class="num">0.46</td><td class="num">0.07</td><td>passed</td></tr><tr><td>known_probability</td><td class="num">0.57</td><td class="num">0.71</td><td><b class="stop">stopped</b></td></tr><tr><td>known_margin</td><td class="num">0.38</td><td class="num">0.00</td><td>passed</td></tr><tr><td>known_distance</td><td class="num">0.19</td><td class="num">0.20</td><td>passed</td></tr><tr><td>unfamiliar_probability</td><td class="num">0.57</td><td class="num">0.71</td><td>passed</td></tr><tr><td>unfamiliar_distance</td><td class="num">0.19</td><td class="num">0.20</td><td><b class="stop">stopped</b></td></tr><tr><td>noise_high</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>biological_evidence</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>What the models measured</h2>
+    <dl><dt>Found in the photo</dt><dd>animal, score 0.98</dd>
+    
+    <dt>Quality</dt><dd>0.46</dd>
+    <dt>Model's first guesses</dt><dd>Melursus ursinus, 0.35</dd><dt></dt><dd>Muntiacus muntjak, 0.35</dd><dt></dt><dd>Bos frontalis, 0.12</dd></dl>
+    <p class="quiet">Raw guesses from a ready-made model, not our decision.</p>
+  </section>
+  <section>
+    <h2>Where it came from</h2>
+    <dl><dt>File</dt><dd>2_wild_dog.jpg</dd>
+    <dt>Labelled as</dt><dd>no label</dd>
+    <dt>Site</dt><dd>not recorded</dd>
+    <dt>Time</dt><dd>not recorded</dd>
+    <dt>Habitat</dt><dd>not recorded</dd>
+    <dt>Fits this place and time</dt><dd>not enough data</dd>
+    <dt>Credit</dt><dd><a href="https://www.gbif.org/occurrence/4145292631">Royle Safaris</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></dd></dl>
+  </section>
+</div>
+<section class="block"><h2>Closest known examples</h2><div class="thumbs"><a ><img src="../../../media/56ba4ce4e1b86ab5.webp" alt="" loading="lazy"><span>Muntiacus muntjak</span></a><a ><img src="../../../media/2b44d2cd2b294e33.webp" alt="" loading="lazy"><span>Rusa unicolor</span></a><a ><img src="../../../media/398037e4cb195058.webp" alt="" loading="lazy"><span>Muntiacus muntjak</span></a></div></section>
+
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../../credits/">Photo and sound credits</a></p></footer>
+<script src="../../../static/explorer/inspector.js"></script>
+</body>
+</html>

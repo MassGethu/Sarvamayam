@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unfamiliar, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../../" aria-current="page">Try it</a>
+    <a href="../../../nilgiris_v1/">Overview</a>
+    <a href="../../../nilgiris_v1/inspector/">Inspector</a>
+    <a href="../../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../../nilgiris_v1/evaluation/">Evaluation</a>
+    
+    <a href="../../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="inspector">
+
+<section class="lead verdict UNFAMILIAR">
+  <div class="verdict-meta">
+    <span class="verdict-tag">Unfamiliar</span>
+    <span><b>Confidence</b> <span class="num">0.42</span></span>
+  </div>
+  <h1>Unfamiliar to our reference set</h1>
+  <p>Classifier probability is below the known-match threshold.</p>
+  <p class="truth"><b>What it really is</b> A sloth bear. Canopy was taught sloth bears, but never saw this photo in training.</p>
+</section>
+<div class="tools"><p>Compared with <b>nilgiris_v1</b></p><div class="step"><span class="num">3 of 3</span><a id="previous" href="../../../nilgiris_v1~2359c13ad1c9/inspector/c7dbb4e4c84e1f0d_i01/">Previous</a><a href="../../../">Try another one</a></div></div>
+
+
+
+
+<figure class="photo"><div><img src="../../../media/131c41f9af31f24d.webp" alt="Camera-trap photo being judged"><i class="box" style="left:0.009%;top:53.134%;width:34.537%;height:42.111%"></i></div></figure>
+
+
+<div class="evidence">
+  <section>
+    <h2>What pushed the decision</h2>
+    <ul class="bars signed"><li><span>probe</span><i class="" style="width:100.0%"></i><span class="num">0.42</span></li><li><span>distance</span><i class="" style="width:35.4%"></i><span class="num">0.15</span></li><li><span>quality</span><i class="" style="width:50.9%"></i><span class="num">0.21</span></li></ul>
+    <p class="quiet">A negative score counts against a match.</p>
+  </section>
+  <section>
+    <h2>Checks it went through</h2>
+    <table><thead><tr><th>Check</th><th>Value</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>animal_detection</td><td class="num"></td><td class="num"></td><td>passed</td></tr><tr><td>quality</td><td class="num">0.21</td><td class="num">0.07</td><td>passed</td></tr><tr><td>known_probability</td><td class="num">0.42</td><td class="num">0.71</td><td><b class="stop">stopped</b></td></tr><tr><td>known_margin</td><td class="num">0.28</td><td class="num">0.00</td><td>passed</td></tr><tr><td>known_distance</td><td class="num">0.15</td><td class="num">0.20</td><td>passed</td></tr><tr><td>unfamiliar_probability</td><td class="num">0.42</td><td class="num">0.71</td><td>passed</td></tr><tr><td>unfamiliar_distance</td><td class="num">0.15</td><td class="num">0.20</td><td><b class="stop">stopped</b></td></tr><tr><td>noise_high</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>biological_evidence</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>What the models measured</h2>
+    <dl><dt>Found in the photo</dt><dd>animal, score 0.25</dd>
+    
+    <dt>Quality</dt><dd>0.21</dd>
+    <dt>Model's first guesses</dt><dd>Melursus ursinus, 0.71</dd><dt></dt><dd>Panthera tigris, 0.14</dd><dt></dt><dd>Panthera pardus, 0.07</dd></dl>
+    <p class="quiet">Raw guesses from a ready-made model, not our decision.</p>
+  </section>
+  <section>
+    <h2>Where it came from</h2>
+    <dl><dt>File</dt><dd>6_bear_at_night.jpg</dd>
+    <dt>Labelled as</dt><dd>no label</dd>
+    <dt>Site</dt><dd>not recorded</dd>
+    <dt>Time</dt><dd>not recorded</dd>
+    <dt>Habitat</dt><dd>not recorded</dd>
+    <dt>Fits this place and time</dt><dd>not enough data</dd>
+    <dt>Credit</dt><dd><a href="https://www.gbif.org/occurrence/3113529309">KANS</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></dd></dl>
+  </section>
+</div>
+<section class="block"><h2>Closest known examples</h2><div class="thumbs"><a ><img src="../../../media/5fc8a240034d2719.webp" alt="" loading="lazy"><span>Melursus ursinus</span></a><a ><img src="../../../media/30e8934ae0677c80.webp" alt="" loading="lazy"><span>Melursus ursinus</span></a><a ><img src="../../../media/a6ee0277e2812123.webp" alt="" loading="lazy"><span>Elephas maximus</span></a></div></section>
+<section class="block"><h2>Everything found in this file</h2><div class="thumbs small"><a href="../../../nilgiris_v1~2359c13ad1c9/inspector/c7dbb4e4c84e1f0d_i00/" aria-label="image 1"><img src="../../../media/731990428875f1fa.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1~2359c13ad1c9/inspector/c7dbb4e4c84e1f0d_i01/" aria-label="image 2"><img src="../../../media/68db2d02ec574af6.webp" alt="" loading="lazy"></a><a href="../../../nilgiris_v1~2359c13ad1c9/inspector/c7dbb4e4c84e1f0d_i02/" aria-current="true" aria-label="image 3"><img src="../../../media/9e09e84a8a220c64.webp" alt="" loading="lazy"></a></div></section>
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../../credits/">Photo and sound credits</a></p></footer>
+<script src="../../../static/explorer/inspector.js"></script>
+</body>
+</html>

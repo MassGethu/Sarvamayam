@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Known, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../../" aria-current="page">Try it</a>
+    <a href="../../../nilgiris_v1/">Overview</a>
+    <a href="../../../nilgiris_v1/inspector/">Inspector</a>
+    <a href="../../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../../nilgiris_v1/evaluation/">Evaluation</a>
+    
+    <a href="../../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="inspector">
+
+<section class="lead verdict KNOWN">
+  <div class="verdict-meta">
+    <span class="verdict-tag">Known</span>
+    <span><b>Confidence</b> <span class="num">0.99</span></span>
+  </div>
+  <h1>Panthera tigris</h1>
+  <p>Probability, margin, and distance support a known match.</p>
+  <p class="truth"><b>What it really is</b> A tiger. Canopy was taught tigers, but never saw this photo in training.</p>
+</section>
+<div class="tools"><p>Compared with <b>nilgiris_v1</b></p><div class="step"><a href="../../../">Try another one</a></div></div>
+
+
+
+
+<figure class="photo"><div><img src="../../../media/77fe4810112d6da1.webp" alt="Camera-trap photo being judged"><i class="box" style="left:0.000%;top:14.866%;width:71.864%;height:82.441%"></i></div></figure>
+
+
+<div class="evidence">
+  <section>
+    <h2>What pushed the decision</h2>
+    <ul class="bars signed"><li><span>probe</span><i class="" style="width:100.0%"></i><span class="num">0.99</span></li><li><span>distance</span><i class="" style="width:4.0%"></i><span class="num">0.04</span></li><li><span>quality</span><i class="" style="width:41.3%"></i><span class="num">0.41</span></li></ul>
+    <p class="quiet">A negative score counts against a match.</p>
+  </section>
+  <section>
+    <h2>Checks it went through</h2>
+    <table><thead><tr><th>Check</th><th>Value</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>animal_detection</td><td class="num"></td><td class="num"></td><td>passed</td></tr><tr><td>quality</td><td class="num">0.41</td><td class="num">0.07</td><td>passed</td></tr><tr><td>known_probability</td><td class="num">0.99</td><td class="num">0.71</td><td>passed</td></tr><tr><td>known_margin</td><td class="num">0.99</td><td class="num">0.00</td><td>passed</td></tr><tr><td>known_distance</td><td class="num">0.04</td><td class="num">0.20</td><td>passed</td></tr><tr><td>noise_high</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>biological_evidence</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>unfamiliar_probability</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>unfamiliar_distance</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>What the models measured</h2>
+    <dl><dt>Found in the photo</dt><dd>animal, score 0.96</dd>
+    
+    <dt>Quality</dt><dd>0.41</dd>
+    <dt>Model's first guesses</dt><dd>Panthera tigris, 1.00</dd><dt></dt><dd>Elephas maximus, 0.00</dd><dt></dt><dd>Melursus ursinus, 0.00</dd></dl>
+    <p class="quiet">Raw guesses from a ready-made model, not our decision.</p>
+  </section>
+  <section>
+    <h2>Where it came from</h2>
+    <dl><dt>File</dt><dd>1_tiger.jpg</dd>
+    <dt>Labelled as</dt><dd>no label</dd>
+    <dt>Site</dt><dd>not recorded</dd>
+    <dt>Time</dt><dd>not recorded</dd>
+    <dt>Habitat</dt><dd>not recorded</dd>
+    <dt>Fits this place and time</dt><dd>not enough data</dd>
+    <dt>Credit</dt><dd><a href="https://www.gbif.org/occurrence/4500550894">Vaibhav Mupadi</a>, <a href="https://creativecommons.org/licenses/by-nc/4.0/">CC BY-NC 4.0</a></dd></dl>
+  </section>
+</div>
+<section class="block"><h2>Closest known examples</h2><div class="thumbs"><a ><img src="../../../media/0ab2f389d331189f.webp" alt="" loading="lazy"><span>Panthera tigris</span></a><a ><img src="../../../media/d7553ed6c750906a.webp" alt="" loading="lazy"><span>Panthera tigris</span></a><a ><img src="../../../media/954c93f067cdb3d1.webp" alt="" loading="lazy"><span>Panthera tigris</span></a></div></section>
+
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../../credits/">Photo and sound credits</a></p></footer>
+<script src="../../../static/explorer/inspector.js"></script>
+</body>
+</html>

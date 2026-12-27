@@ -1,0 +1,786 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Data quality · Canopy</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../../static/explorer/canopy.css">
+  <link rel="stylesheet" href="../../static/ghost/survey.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav ghost-nav">
+  <a class="brand" href="../../">Canopy</a>
+  <nav aria-label="Missions">
+    <a href="../../">Main mission</a>
+    <a href="../../ghost/" aria-current="location">The Ghost Population</a>
+  </nav>
+  <span class="dataset-tag">ghost_v1</span>
+</header>
+
+<div class="ghost-subnav"><nav aria-label="Ghost Population pages">
+    <a href="../../ghost/">Overview</a>
+    <a href="../../ghost/species/">Species &amp; sites</a>
+    <a href="../../ghost/plan/">Field plan</a>
+    <a href="../../ghost/quality/" aria-current="page">Data quality</a>
+  </nav></div>
+<main id="main" class="ghost-page">
+  <p class="ghost-disclosure">Synthetic survey data. BLIND sites have no ground truth; their results are estimates.</p>
+  
+<section class="lead ghost-lead">
+  <div><p class="ghost-kicker">The Ghost Population</p><h1>What the data can support</h1></div>
+  <p>Compare corrected estimates with raw detections on held-out CAL sites, then see how the survey records were cleaned.</p>
+</section>
+
+
+<section class="block ghost-block">
+  <h2>Corrected estimates vs raw detection</h2>
+  <p class="section-intro">For each region and wave, the interval contained the true share of occupied sites in <b>55 of 60</b> cases (target 90%). By species, it did so in 587 of 600.</p>
+  <dl class="ghost-facts"><div><dt>Folds</dt><dd>5</dd></div><div><dt>Seed</dt><dd>42</dd></div><div><dt>N sites</dt><dd>60</dd></div><div><dt>N truth rows</dt><dd>2400</dd></div></dl>
+  <dl class="ghost-facts"><div><dt>Feasible folds</dt><dd>5</dd></div></dl>
+  
+  <details class="quality-details" open><summary>Presence estimates</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Records evaluated</th>
+        <td>2400
+</td><td>2400
+</td>
+      </tr><tr><th scope="row">Brier score</th>
+        <td>0.068
+</td><td>0.257
+</td>
+      </tr><tr><th scope="row">Log loss</th>
+        <td>0.224
+</td><td>8.880
+</td>
+      </tr><tr><th scope="row">AUROC</th>
+        <td>0.969
+</td><td>0.744
+</td>
+      </tr></tbody>
+    </table>
+    
+  </details>
+  
+  <details class="quality-details"><summary>Loss and gain labels</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Records evaluated</th>
+        <td>600
+</td><td>600
+</td>
+      </tr><tr><th scope="row">True positives</th>
+        <td>68
+</td><td>63
+</td>
+      </tr><tr><th scope="row">False positives</th>
+        <td>18
+</td><td>97
+</td>
+      </tr><tr><th scope="row">False negatives</th>
+        <td>47
+</td><td>52
+</td>
+      </tr><tr><th scope="row">Precision</th>
+        <td>0.791
+</td><td>0.394
+</td>
+      </tr><tr><th scope="row">Recall</th>
+        <td>0.591
+</td><td>0.548
+</td>
+      </tr><tr><th scope="row">F1</th>
+        <td>0.677
+</td><td>0.458
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Misleading raw losses</dt><dd>97</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Central · W0</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.516
+</td><td>0.715
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.006
+</td><td>0.205
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.51</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Central · W1</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.507
+</td><td>0.655
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.008
+</td><td>0.140
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.515</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Central · W2</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.437
+</td><td>0.675
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.003
+</td><td>0.235
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.44</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Central · W3</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.408
+</td><td>0.635
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.007
+</td><td>0.220
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.415</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Central · Early to late change</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>-0.089
+</td><td>-0.030
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.004
+</td><td>0.055
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>-0.08499999999999996</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>North · W0</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.477
+</td><td>0.640
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.023
+</td><td>0.140
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.5</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>North · W1</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.466
+</td><td>0.665
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.039
+</td><td>0.160
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.505</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>North · W2</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.426
+</td><td>0.575
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.054
+</td><td>0.095
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.48</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>North · W3</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.394
+</td><td>0.575
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.061
+</td><td>0.120
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.455</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>North · Early to late change</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>-0.061
+</td><td>-0.078
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.026
+</td><td>0.043
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>-0.03499999999999992</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>South · W0</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.541
+</td><td>0.665
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.001
+</td><td>0.125
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.54</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>South · W1</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.541
+</td><td>0.735
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.014
+</td><td>0.180
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.555</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>South · W2</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.541
+</td><td>0.835
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.016
+</td><td>0.310
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.525</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>South · W3</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>0.517
+</td><td>0.810
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.008
+</td><td>0.285
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>0.525</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>South · Early to late change</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Estimate</th>
+        <td>-0.012
+</td><td>0.123
+</td>
+      </tr><tr><th scope="row">Absolute error</th>
+        <td>0.011
+</td><td>0.145
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Truth</dt><dd>-0.022500000000000075</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Field plan · CAL fold 1</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Weighted true losses</th>
+        <td>70
+</td><td>59
+</td>
+      </tr><tr><th scope="row">Total cost</th>
+        <td>30
+</td><td>29
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Status</dt><dd>ok</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Field plan · CAL fold 2</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Weighted true losses</th>
+        <td>51
+</td><td>43
+</td>
+      </tr><tr><th scope="row">Total cost</th>
+        <td>30
+</td><td>26
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Status</dt><dd>ok</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Field plan · CAL fold 3</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Weighted true losses</th>
+        <td>44
+</td><td>48
+</td>
+      </tr><tr><th scope="row">Total cost</th>
+        <td>28
+</td><td>28
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Status</dt><dd>ok</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Field plan · CAL fold 4</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Weighted true losses</th>
+        <td>65
+</td><td>50
+</td>
+      </tr><tr><th scope="row">Total cost</th>
+        <td>30
+</td><td>27
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Status</dt><dd>ok</dd></dl>
+  </details>
+  
+  <details class="quality-details"><summary>Field plan · CAL fold 5</summary>
+    
+    <table><thead><tr><th scope="col">Metric</th><th scope="col">Corrected</th><th scope="col">Raw detections</th></tr></thead>
+      <tbody><tr><th scope="row">Weighted true losses</th>
+        <td>30
+</td><td>25
+</td>
+      </tr><tr><th scope="row">Total cost</th>
+        <td>27
+</td><td>30
+</td>
+      </tr></tbody>
+    </table>
+    <dl><dt>Status</dt><dd>ok</dd></dl>
+  </details>
+  
+</section>
+<section class="block ghost-block">
+  <h2>Cleaning the survey records</h2>
+  
+  <ul class="fix-list"><li>
+    <p><b>Boolean reported detection</b> <span class="row-count">211 rows</span></p>
+    <p>normalize</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Exact duplicate</b> <span class="row-count">1037 rows</span></p>
+    <p>drop</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Invalid event count</b> <span class="row-count">135 rows</span></p>
+    <p>null</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Invalid model score</b> <span class="row-count">195 rows</span></p>
+    <p>null</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Missing event count</b> <span class="row-count">4695 rows</span></p>
+    <p>null</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Missing model score</b> <span class="row-count">5078 rows</span></p>
+    <p>null</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Missing reported detection</b> <span class="row-count">4702 rows</span></p>
+    <p>null</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Normalized species id</b> <span class="row-count">715 rows</span></p>
+    <p>normalize</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Normalized survey id</b> <span class="row-count">658 rows</span></p>
+    <p>normalize</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Percentage model score</b> <span class="row-count">260 rows</span></p>
+    <p>divide_100</p><code>detector_outputs.csv</code>
+  </li><li>
+    <p><b>Exact duplicate</b> <span class="row-count">12 rows</span></p>
+    <p>drop</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Invalid canopy fraction</b> <span class="row-count">4 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Invalid disturbance index</b> <span class="row-count">5 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Invalid water availability</b> <span class="row-count">6 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Missing canopy fraction</b> <span class="row-count">6 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Missing disturbance index</b> <span class="row-count">10 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Missing fragmentation</b> <span class="row-count">14 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Missing water availability</b> <span class="row-count">14 rows</span></p>
+    <p>null</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Normalized site id</b> <span class="row-count">16 rows</span></p>
+    <p>normalize</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Normalized wave</b> <span class="row-count">9 rows</span></p>
+    <p>normalize</p><code>habitat_by_wave.csv</code>
+  </li><li>
+    <p><b>Active above scheduled</b> <span class="row-count">15 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Exact duplicate</b> <span class="row-count">104 rows</span></p>
+    <p>drop</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Invalid active minutes</b> <span class="row-count">19 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Invalid noise index</b> <span class="row-count">37 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Invalid obstruction index</b> <span class="row-count">39 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Invalid rain index</b> <span class="row-count">34 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Missing active minutes</b> <span class="row-count">57 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Missing effort fraction</b> <span class="row-count">91 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Missing noise index</b> <span class="row-count">129 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Missing obstruction index</b> <span class="row-count">153 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Missing rain index</b> <span class="row-count">139 rows</span></p>
+    <p>null</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized firmware</b> <span class="row-count">110 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized modality</b> <span class="row-count">88 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized site id</b> <span class="row-count">99 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized survey id</b> <span class="row-count">98 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized time of day</b> <span class="row-count">53 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li><li>
+    <p><b>Normalized wave</b> <span class="row-count">87 rows</span></p>
+    <p>normalize</p><code>surveys.csv</code>
+  </li></ul>
+  
+  
+  <details class="quality-details"><summary>Checks that found nothing</summary>
+    <ul class="fix-list"><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>detector_outputs.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>detector_outputs.csv</code>
+    </li><li>
+      <p><b>Orphan survey</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>detector_outputs.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>detector_outputs.csv</code>
+    </li><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>habitat_by_wave.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>habitat_by_wave.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>habitat_by_wave.csv</code>
+    </li><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>reference_occupancy.csv</code>
+    </li><li>
+      <p><b>Exact duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>reference_occupancy.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>reference_occupancy.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>reference_occupancy.csv</code>
+    </li><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>sites.csv</code>
+    </li><li>
+      <p><b>Exact duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>sites.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>sites.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>sites.csv</code>
+    </li><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>species.csv</code>
+    </li><li>
+      <p><b>Exact duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>species.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>species.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>species.csv</code>
+    </li><li>
+      <p><b>Conflicting duplicate</b> <span class="row-count">0 rows</span></p>
+      <p>drop_all_key_rows</p><code>surveys.csv</code>
+    </li><li>
+      <p><b>Invalid required row</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>surveys.csv</code>
+    </li><li>
+      <p><b>No detector rows</b> <span class="row-count">0 rows</span></p>
+      <p>keep</p><code>surveys.csv</code>
+    </li><li>
+      <p><b>Unknown reference</b> <span class="row-count">0 rows</span></p>
+      <p>drop</p><code>surveys.csv</code>
+    </li></ul>
+  </details>
+  
+  
+  <details class="quality-details"><summary>Cleaned table sizes</summary>
+    <dl><dt>ghost_sites</dt><dd>120</dd><dt>ghost_species</dt><dd>10</dd><dt>ghost_surveys</dt><dd>5760</dd><dt>ghost_detections</dt><dd>57600</dd><dt>ghost_habitat</dt><dd>480</dd><dt>ghost_truth</dt><dd>2400</dd></dl>
+  </details>
+</section>
+<section class="block ghost-block">
+  <h2>Designing the next survey</h2>
+  
+    <p class="section-intro"><strong>No tested design reaches 80% power with at most 60 sites; for a 20 percentage-point decline the best estimated power at 40 sites is 64.0% (Monte Carlo SE 2.8%) using 6 51-minute audio visits per wave with F2. Keep effort and firmware comparable between waves: halving minutes and switching to F2 gives a pooled naive change of -8.6 percentage points for a true -5.0 point change, and firmware choice also requires separate false-detection calibration.</strong></p>
+    
+    <div class="scroll survey-design" tabindex="0" role="region" aria-label="Survey designs and sites needed">
+    <table><caption>How likely each survey is to notice a real drop of 20 percentage points</caption>
+      <thead><tr><th scope="col">Modality</th><th scope="col">Firmware</th><th scope="col">Minutes per visit</th><th scope="col">Visits per site</th><th scope="col">Chance of noticing with 40 sites</th><th scope="col">Sites needed for 80%</th></tr></thead>
+      <tbody><tr><th scope="row">Audio</th><td>F1</td>
+        <td>31
+</td>
+        <td>6
+</td>
+        <td>35.3%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F1</td>
+        <td>31
+</td>
+        <td>12
+</td>
+        <td>59.7%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F2</td>
+        <td>31
+</td>
+        <td>6
+</td>
+        <td>52.3%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F2</td>
+        <td>31
+</td>
+        <td>12
+</td>
+        <td>60.7%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F1</td>
+        <td>51
+</td>
+        <td>6
+</td>
+        <td>53.3%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F1</td>
+        <td>51
+</td>
+        <td>12
+</td>
+        <td>59.7%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F2</td>
+        <td>51
+</td>
+        <td>6
+</td>
+        <td>64%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Audio</th><td>F2</td>
+        <td>51
+</td>
+        <td>12
+</td>
+        <td>61.3%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F1</td>
+        <td>119
+</td>
+        <td>6
+</td>
+        <td>16.3%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F1</td>
+        <td>119
+</td>
+        <td>12
+</td>
+        <td>47%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F2</td>
+        <td>119
+</td>
+        <td>6
+</td>
+        <td>30%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F2</td>
+        <td>119
+</td>
+        <td>12
+</td>
+        <td>58.7%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F1</td>
+        <td>205
+</td>
+        <td>6
+</td>
+        <td>38.7%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F1</td>
+        <td>205
+</td>
+        <td>12
+</td>
+        <td>60%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F2</td>
+        <td>205
+</td>
+        <td>6
+</td>
+        <td>52%
+</td>
+        <td>More than 60</td>
+      </tr><tr><th scope="row">Camera</th><td>F2</td>
+        <td>205
+</td>
+        <td>12
+</td>
+        <td>60.7%
+</td>
+        <td>More than 60</td>
+      </tr></tbody>
+    </table></div>
+    
+    
+    <h3>Ghost check</h3>
+    <ul class="disclosures">
+      <li>For a simulated 5 percentage point
+ drop, the mean raw change was -8.6 percentage points
+ and the true change was -5 percentage points
+.</li>
+    
+      <li>For a simulated 10 percentage point
+ drop, the mean raw change was -12.5 percentage points
+ and the true change was -10 percentage points
+.</li>
+    
+      <li>For a simulated 20 percentage point
+ drop, the mean raw change was -20.3 percentage points
+ and the true change was -20 percentage points
+.</li>
+    </ul>
+    
+    <ul class="disclosures replay-notes"><li>Simulated from detection rates estimated on synthetic data.</li><li>Planning calculations, not held-out accuracy measurements or confirmed BLIND outcomes; no truth tables read.</li><li>FINDINGS.md contains no explicit effort bands. Fallback: split positive active minutes at the within-modality median, pooling firmware, and use each half median as the candidate minutes. Zero/null minutes excluded from rate estimation.</li><li>Effort bands split at: audio 41 minutes, camera 166 minutes.</li><li>Hazard fit uses 4800 occupancy rows and 51992 known positive-effort detector responses; weighted hazard RMSE=1.053789.</li><li>The aggregate p_detect decomposition is approximate: species, region, time and covariate heterogeneity are pooled; posterior psi weights and p_detect are estimated from the same responses, not independent calibration labels. Uncertainty in fitted detection hazards is not propagated, and rate comparisons are not causal firmware effects.</li><li>Constant occupancy within each wave, independent sites, independent wave states, independent visits given presence; constant psi and p refitted separately per wave. Simulations assume zero false detections; F2 false detections seen in Ghost data require separate calibration before field use.</li><li>300 simulations per cell; site grid 10,20,30,40,50,60; common random numbers across designs. Power curves are empirical and can fluctuate. sites_needed_80=null means not reached on this grid, not impossible.</li><li>Asymptotic 90% Wald intervals can be inaccurate at small N. Zero-detection or psi=1 boundary fits have infinite variance and count as no detected decline; all replicates remain in the power denominator.</li><li>Ghost check: naive occupancy is the fraction of sites with any detection, ignoring both changed effort and firmware. N=40, equal pooling of F1 modality/band/visit designs, 300 replicates each; late minutes halved and F2 applied. Matched unchanged-design controls isolate the effect of the survey change; no false detections simulated.</li><li>Likelihood reference: https://www.uvm.edu/~tdonovan/Occupancy%20Exercises/Exercise3/Exercise%203.%20%20Single-Species%2C%20Single-Season%20Occupancy%20Models.pdf</li><li>Solver reference: https://docs.scipy.org/doc/scipy/reference/generated/scipy.optimize.brentq.html</li></ul>
+  
+</section>
+
+<section class="block ghost-block"><h2>What to keep in mind</h2><ul class="disclosures"><li>Synthetic data.</li><li>BLIND sites have no reference truth.</li><li>Raw detections have no uncertainty interval. Undefined metrics are null.</li><li>Folds hold out reference truth from fit. The occupancy model may use unlabeled surveys from all sites to estimate occupancy priors.</li><li>Trend settings are fixed across folds. If their upstream defaults were chosen on these CAL sites, label and plan metrics do not independently validate that tuning.</li><li>The effort terms, the link between waves, the evidence weight and the loss thresholds were chosen by comparing variants on the same 60 CAL sites, so these metrics are somewhat optimistic, not independent.</li><li>Coverage measures how often each regional interval contains the true share of occupied held-out sites for that wave, by species and across all species.</li><li>Plans are omitted for folds that cannot meet the configured budget and regional minimum.</li></ul></section>
+
+
+</main>
+</body>
+</html>

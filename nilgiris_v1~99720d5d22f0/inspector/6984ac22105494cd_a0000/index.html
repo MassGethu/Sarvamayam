@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noise, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../../" aria-current="page">Try it</a>
+    <a href="../../../nilgiris_v1/">Overview</a>
+    <a href="../../../nilgiris_v1/inspector/">Inspector</a>
+    <a href="../../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../../nilgiris_v1/evaluation/">Evaluation</a>
+    
+    <a href="../../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="inspector">
+
+<section class="lead verdict NOISE">
+  <div class="verdict-meta">
+    <span class="verdict-tag">Noise</span>
+    <span><b>Confidence</b> <span class="num">0.99</span></span>
+  </div>
+  <h1>Noise</h1>
+  <p>The noise score met the noise threshold.</p>
+  <p class="truth"><b>What it really is</b> A helicopter.</p>
+</section>
+<div class="tools"><p>Compared with <b>nilgiris_v1</b></p><div class="step"><a href="../../../">Try another one</a></div></div>
+
+
+
+
+<figure class="strip" id="strip" data-clip="../../../media/3174cfa7af64ac65.mp3" data-span="0.000 5.000" data-from="0.000">
+  <div class="paper">
+    
+    <img src="../../../media/72f5bbe2efb894ab.webp" alt="Spectrogram of the recording. The marked stretch is the one being judged.">
+    <a class="tab NOISE" style="left:0.000%;width:100.000%" href="../../../nilgiris_v1~99720d5d22f0/inspector/6984ac22105494cd_a0000/" aria-label="Sound at 0.0 seconds" aria-current="true"></a>
+    <i class="playhead" hidden></i>
+  </div>
+  <figcaption><span class="num">0.0 s</span><button id="play" class="button" type="button">Play</button><span class="num">5.0 s</span></figcaption>
+</figure>
+
+
+<div class="evidence">
+  <section>
+    <h2>What pushed the decision</h2>
+    <ul class="bars signed"><li><span>probe</span><i class="" style="width:69.7%"></i><span class="num">0.69</span></li><li><span>distance</span><i class="" style="width:59.9%"></i><span class="num">0.60</span></li><li><span>quality</span><i class="" style="width:58.8%"></i><span class="num">0.58</span></li><li><span>noise</span><i class="" style="width:100.0%"></i><span class="num">0.99</span></li></ul>
+    <p class="quiet">A negative score counts against a match.</p>
+  </section>
+  <section>
+    <h2>Checks it went through</h2>
+    <table><thead><tr><th>Check</th><th>Value</th><th>Limit</th><th>Result</th></tr></thead><tbody><tr><td>quality</td><td class="num">0.58</td><td class="num">0.00</td><td>passed</td></tr><tr><td>noise_high</td><td class="num">0.99</td><td class="num">0.38</td><td>passed</td></tr><tr><td>animal_detection</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>biological_evidence</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>known_probability</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>known_margin</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>known_distance</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>unfamiliar_probability</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr><tr><td>unfamiliar_distance</td><td class="num"></td><td class="num"></td><td><b class="stop">stopped</b></td></tr></tbody></table>
+  </section>
+  <section>
+    <h2>What the models measured</h2>
+    <dl>
+    <dt>Chance it is noise</dt><dd>0.99</dd>
+    <dt>Quality</dt><dd>0.58</dd>
+    <dt>Model's first guesses</dt><dd>Vehicle</dd><dt></dt><dd>Aircraft</dd><dt></dt><dd>Rail transport</dd></dl>
+    <p class="quiet">Raw guesses from a ready-made model, not our decision.</p>
+  </section>
+  <section>
+    <h2>Where it came from</h2>
+    <dl><dt>File</dt><dd>3_helicopter.wav</dd>
+    <dt>Labelled as</dt><dd>no label</dd>
+    <dt>Site</dt><dd>not recorded</dd>
+    <dt>Time</dt><dd>not recorded</dd>
+    <dt>Habitat</dt><dd>not recorded</dd>
+    <dt>Fits this place and time</dt><dd>not enough data</dd>
+    <dt>Credit</dt><dd><a href="http://www.freesound.org/people/bwav/sounds/68630/">bwav</a>, <a href="https://creativecommons.org/licenses/by-nc/3.0/">CC BY-NC 3.0</a></dd></dl>
+  </section>
+</div>
+<section class="block"><h2>Closest known examples</h2><div class="thumbs"><a ><img src="../../../media/351b7906e7d00d4b.webp" alt="" loading="lazy"><span>Acridotheres tristis</span></a><a ><img src="../../../media/82b2043abd0aba30.webp" alt="" loading="lazy"><span>Acridotheres tristis</span></a><a ><img src="../../../media/218a898a365ba5aa.webp" alt="" loading="lazy"><span>Psilopogon haemacephalus</span></a></div></section>
+
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../../credits/">Photo and sound credits</a></p></footer>
+<script src="../../../static/explorer/inspector.js"></script>
+</body>
+</html>

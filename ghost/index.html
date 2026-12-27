@@ -1,0 +1,390 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What is really disappearing · Canopy</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="../static/explorer/canopy.css">
+  <link rel="stylesheet" href="../static/ghost/survey.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav ghost-nav">
+  <a class="brand" href="../">Canopy</a>
+  <nav aria-label="Missions">
+    <a href="../">Main mission</a>
+    <a href="../ghost/" aria-current="location">The Ghost Population</a>
+  </nav>
+  <span class="dataset-tag">ghost_v1</span>
+</header>
+
+<div class="ghost-subnav"><nav aria-label="Ghost Population pages">
+    <a href="../ghost/" aria-current="page">Overview</a>
+    <a href="../ghost/species/">Species &amp; sites</a>
+    <a href="../ghost/plan/">Field plan</a>
+    <a href="../ghost/quality/">Data quality</a>
+  </nav></div>
+<main id="main" class="ghost-page">
+  <p class="ghost-disclosure">Synthetic survey data. BLIND sites have no ground truth; their results are estimates.</p>
+  
+<section class="lead ghost-lead">
+  <div><p class="ghost-kicker">The Ghost Population</p><h1>What is really disappearing</h1></div>
+  <p>Raw detections can make some regions look richer and others look poorer. Estimated presence is corrected for survey effort and detector changes.</p>
+</section>
+
+
+<section class="block ghost-block">
+  <div class="section-heading">
+    <h2>Detections and estimated presence</h2>
+    <ul class="chart-key" aria-label="Chart legend">
+      <li><i class="raw-key"></i> Raw detection rate</li>
+      <li><i class="corrected-key"></i> Corrected presence</li>
+      <li><i class="interval-key"></i> Presence interval</li>
+      <li class="replay-legend"><i class="replay-key"></i> If the survey had not changed</li>
+    </ul>
+  </div>
+  <div class="region-charts">
+    <figure class="region-chart">
+      <h3>North</h3>
+      <svg viewBox="0 0 300 162" role="img" aria-label="North raw and corrected rates, including a replay with the survey held constant, with interval and W2 change marker">
+        
+        <line x1="44" x2="273" y1="24" y2="24" class="chart-grid"/>
+        <text x="34" y="24" text-anchor="end" dominant-baseline="middle">100%</text>
+        
+        <line x1="44" x2="273" y1="79" y2="79" class="chart-grid"/>
+        <text x="34" y="79" text-anchor="end" dominant-baseline="middle">50%</text>
+        
+        <line x1="44" x2="273" y1="134" y2="134" class="chart-grid"/>
+        <text x="34" y="134" text-anchor="end" dominant-baseline="middle">0%</text>
+        
+        <line x1="195" x2="195" y1="18" y2="134" class="chart-change"/>
+        <polygon points="45,75.43 120,76.25 195,81.20 270,84.78 270,90.82 195,86.42 120,80.93 45,79.55" class="chart-interval"/>
+        
+          <polyline points="45,60.58 120,60.03 195,69.92 270,73.22" class="chart-raw"/>
+          <circle cx="45" cy="60.58" r="3" class="chart-dot-raw"/><circle cx="120" cy="60.03" r="3" class="chart-dot-raw"/><circle cx="195" cy="69.92" r="3" class="chart-dot-raw"/><circle cx="270" cy="73.22" r="3" class="chart-dot-raw"/>
+        
+          <polyline points="45,77.71 120,78.77 195,83.97 270,87.92" class="chart-corrected"/>
+          <circle cx="45" cy="77.71" r="3" class="chart-dot-corrected"/><circle cx="120" cy="78.77" r="3" class="chart-dot-corrected"/><circle cx="195" cy="83.97" r="3" class="chart-dot-corrected"/><circle cx="270" cy="87.92" r="3" class="chart-dot-corrected"/>
+        
+          <polyline points="45,58.35 120,59.91 195,62.94 270,66.41" class="chart-replay"/>
+          <circle cx="45" cy="58.35" r="3" class="chart-dot-replay"/><circle cx="120" cy="59.91" r="3" class="chart-dot-replay"/><circle cx="195" cy="62.94" r="3" class="chart-dot-replay"/><circle cx="270" cy="66.41" r="3" class="chart-dot-replay"/>
+        
+        <text x="45" y="155" text-anchor="middle">W0</text><text x="120" y="155" text-anchor="middle">W1</text><text x="195" y="155" text-anchor="middle">W2</text><text x="270" y="155" text-anchor="middle">W3</text>
+      </svg>
+      
+      <p class="replay-gap">At W3, North’s raw detection rate was
+        <b>6.2 points lower</b> than if the survey had not changed.</p>
+      
+      <details><summary>Chart values</summary>
+        <div class="scroll" tabindex="0" role="region" aria-label="North chart values"><table><caption class="visually-hidden">North rates in percent</caption>
+          <thead><tr><th scope="col">Wave</th><th scope="col">Raw</th><th scope="col">Replay</th><th scope="col">Corrected</th><th scope="col">Interval</th></tr></thead>
+          <tbody><tr><th scope="row">W0</th>
+            <td>66.8%
+</td>
+            <td>68.8%
+</td>
+            <td>51.2%
+</td>
+            <td>49.5%
+ to 53.3%
+</td>
+          </tr><tr><th scope="row">W1</th>
+            <td>67.3%
+</td>
+            <td>67.4%
+</td>
+            <td>50.2%
+</td>
+            <td>48.3%
+ to 52.5%
+</td>
+          </tr><tr><th scope="row">W2</th>
+            <td>58.3%
+</td>
+            <td>64.6%
+</td>
+            <td>45.5%
+</td>
+            <td>43.3%
+ to 48.0%
+</td>
+          </tr><tr><th scope="row">W3</th>
+            <td>55.3%
+</td>
+            <td>61.4%
+</td>
+            <td>41.9%
+</td>
+            <td>39.3%
+ to 44.8%
+</td>
+          </tr></tbody>
+        </table></div>
+      </details>
+    </figure><figure class="region-chart">
+      <h3>Central</h3>
+      <svg viewBox="0 0 300 162" role="img" aria-label="Central raw and corrected rates, including a replay with the survey held constant, with interval and W2 change marker">
+        
+        <line x1="44" x2="273" y1="24" y2="24" class="chart-grid"/>
+        <text x="34" y="24" text-anchor="end" dominant-baseline="middle">100%</text>
+        
+        <line x1="44" x2="273" y1="79" y2="79" class="chart-grid"/>
+        <text x="34" y="79" text-anchor="end" dominant-baseline="middle">50%</text>
+        
+        <line x1="44" x2="273" y1="134" y2="134" class="chart-grid"/>
+        <text x="34" y="134" text-anchor="end" dominant-baseline="middle">0%</text>
+        
+        <line x1="195" x2="195" y1="18" y2="134" class="chart-change"/>
+        <polygon points="45,69.10 120,71.58 195,81.02 270,84.22 270,90.28 195,86.33 120,76.25 45,73.95" class="chart-interval"/>
+        
+          <polyline points="45,56.17 120,58.38 195,57.00 270,63.88" class="chart-raw"/>
+          <circle cx="45" cy="56.17" r="3" class="chart-dot-raw"/><circle cx="120" cy="58.38" r="3" class="chart-dot-raw"/><circle cx="195" cy="57.00" r="3" class="chart-dot-raw"/><circle cx="270" cy="63.88" r="3" class="chart-dot-raw"/>
+        
+          <polyline points="45,71.88 120,74.15 195,83.86 270,87.55" class="chart-corrected"/>
+          <circle cx="45" cy="71.88" r="3" class="chart-dot-corrected"/><circle cx="120" cy="74.15" r="3" class="chart-dot-corrected"/><circle cx="195" cy="83.86" r="3" class="chart-dot-corrected"/><circle cx="270" cy="87.55" r="3" class="chart-dot-corrected"/>
+        
+          <polyline points="45,54.88 120,57.49 195,62.47 270,65.71" class="chart-replay"/>
+          <circle cx="45" cy="54.88" r="3" class="chart-dot-replay"/><circle cx="120" cy="57.49" r="3" class="chart-dot-replay"/><circle cx="195" cy="62.47" r="3" class="chart-dot-replay"/><circle cx="270" cy="65.71" r="3" class="chart-dot-replay"/>
+        
+        <text x="45" y="155" text-anchor="middle">W0</text><text x="120" y="155" text-anchor="middle">W1</text><text x="195" y="155" text-anchor="middle">W2</text><text x="270" y="155" text-anchor="middle">W3</text>
+      </svg>
+      
+      <p class="replay-gap">At W3, Central’s raw detection rate was
+        <b>1.7 points higher</b> than if the survey had not changed.</p>
+      
+      <details><summary>Chart values</summary>
+        <div class="scroll" tabindex="0" role="region" aria-label="Central chart values"><table><caption class="visually-hidden">Central rates in percent</caption>
+          <thead><tr><th scope="col">Wave</th><th scope="col">Raw</th><th scope="col">Replay</th><th scope="col">Corrected</th><th scope="col">Interval</th></tr></thead>
+          <tbody><tr><th scope="row">W0</th>
+            <td>70.8%
+</td>
+            <td>71.9%
+</td>
+            <td>56.5%
+</td>
+            <td>54.6%
+ to 59.0%
+</td>
+          </tr><tr><th scope="row">W1</th>
+            <td>68.8%
+</td>
+            <td>69.6%
+</td>
+            <td>54.4%
+</td>
+            <td>52.5%
+ to 56.8%
+</td>
+          </tr><tr><th scope="row">W2</th>
+            <td>70.0%
+</td>
+            <td>65.0%
+</td>
+            <td>45.6%
+</td>
+            <td>43.3%
+ to 48.2%
+</td>
+          </tr><tr><th scope="row">W3</th>
+            <td>63.7%
+</td>
+            <td>62.1%
+</td>
+            <td>42.2%
+</td>
+            <td>39.8%
+ to 45.3%
+</td>
+          </tr></tbody>
+        </table></div>
+      </details>
+    </figure><figure class="region-chart">
+      <h3>South</h3>
+      <svg viewBox="0 0 300 162" role="img" aria-label="South raw and corrected rates, including a replay with the survey held constant, with interval and W2 change marker">
+        
+        <line x1="44" x2="273" y1="24" y2="24" class="chart-grid"/>
+        <text x="34" y="24" text-anchor="end" dominant-baseline="middle">100%</text>
+        
+        <line x1="44" x2="273" y1="79" y2="79" class="chart-grid"/>
+        <text x="34" y="79" text-anchor="end" dominant-baseline="middle">50%</text>
+        
+        <line x1="44" x2="273" y1="134" y2="134" class="chart-grid"/>
+        <text x="34" y="134" text-anchor="end" dominant-baseline="middle">0%</text>
+        
+        <line x1="195" x2="195" y1="18" y2="134" class="chart-change"/>
+        <polygon points="45,72.40 120,72.67 195,72.95 270,75.25 270,81.47 195,78.18 120,77.62 45,76.25" class="chart-interval"/>
+        
+          <polyline points="45,60.85 120,58.92 195,39.40 270,46.55" class="chart-raw"/>
+          <circle cx="45" cy="60.85" r="3" class="chart-dot-raw"/><circle cx="120" cy="58.92" r="3" class="chart-dot-raw"/><circle cx="195" cy="39.40" r="3" class="chart-dot-raw"/><circle cx="270" cy="46.55" r="3" class="chart-dot-raw"/>
+        
+          <polyline points="45,74.23 120,75.32 195,75.59 270,78.44" class="chart-corrected"/>
+          <circle cx="45" cy="74.23" r="3" class="chart-dot-corrected"/><circle cx="120" cy="75.32" r="3" class="chart-dot-corrected"/><circle cx="195" cy="75.59" r="3" class="chart-dot-corrected"/><circle cx="270" cy="78.44" r="3" class="chart-dot-corrected"/>
+        
+          <polyline points="45,56.40 120,58.19 195,57.40 270,60.51" class="chart-replay"/>
+          <circle cx="45" cy="56.40" r="3" class="chart-dot-replay"/><circle cx="120" cy="58.19" r="3" class="chart-dot-replay"/><circle cx="195" cy="57.40" r="3" class="chart-dot-replay"/><circle cx="270" cy="60.51" r="3" class="chart-dot-replay"/>
+        
+        <text x="45" y="155" text-anchor="middle">W0</text><text x="120" y="155" text-anchor="middle">W1</text><text x="195" y="155" text-anchor="middle">W2</text><text x="270" y="155" text-anchor="middle">W3</text>
+      </svg>
+      
+      <p class="replay-gap">At W3, South’s raw detection rate was
+        <b>12.7 points higher</b> than if the survey had not changed.</p>
+      
+      <details><summary>Chart values</summary>
+        <div class="scroll" tabindex="0" role="region" aria-label="South chart values"><table><caption class="visually-hidden">South rates in percent</caption>
+          <thead><tr><th scope="col">Wave</th><th scope="col">Raw</th><th scope="col">Replay</th><th scope="col">Corrected</th><th scope="col">Interval</th></tr></thead>
+          <tbody><tr><th scope="row">W0</th>
+            <td>66.5%
+</td>
+            <td>70.5%
+</td>
+            <td>54.3%
+</td>
+            <td>52.5%
+ to 56.0%
+</td>
+          </tr><tr><th scope="row">W1</th>
+            <td>68.3%
+</td>
+            <td>68.9%
+</td>
+            <td>53.3%
+</td>
+            <td>51.2%
+ to 55.8%
+</td>
+          </tr><tr><th scope="row">W2</th>
+            <td>86.0%
+</td>
+            <td>69.6%
+</td>
+            <td>53.1%
+</td>
+            <td>50.7%
+ to 55.5%
+</td>
+          </tr><tr><th scope="row">W3</th>
+            <td>79.5%
+</td>
+            <td>66.8%
+</td>
+            <td>50.5%
+</td>
+            <td>47.8%
+ to 53.4%
+</td>
+          </tr></tbody>
+        </table></div>
+      </details>
+    </figure>
+  </div>
+  <ul class="disclosures replay-notes"><li>The replay gives each visit F1 firmware and its site&#x27;s mean early-wave effort for that modality, capped at the visit&#x27;s scheduled duration.</li><li>For a site and modality without early effort measurements, the replay retains the visit&#x27;s recorded effort.</li><li>The observed-minus-replay gap estimates how the survey changes affected detections and can include model error and sampling variation.</li></ul>
+</section>
+<section class="block ghost-block">
+  <h2>What changed at W2</h2>
+  <p class="section-intro">Survey effort dropped in North and Central. South switched to firmware F2, as did night surveys elsewhere. F2 was more sensitive and also produced more false detections.</p>
+  
+  <div class="scroll" tabindex="0" role="region" aria-label="Survey conditions by wave">
+    <table class="effort-table">
+      <caption>Mean active minutes and F2 share among surveys with known firmware.</caption>
+      <thead><tr><th scope="col">Region</th><th scope="col">W0</th><th scope="col">W1</th><th scope="col" class="wave-change">W2</th><th scope="col">W3</th><th scope="col">Active minutes<br>W1 → W2</th></tr></thead>
+      <tbody><tr><th scope="row">North</th>
+        <td>
+          <b>105.8 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>110.9 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>58.6 min
+</b>
+          <span>33.3% F2
+</span>
+        </td><td>
+          <b>59.5 min
+</b>
+          <span>33.3% F2
+</span>
+        </td>
+        <td><b>-47%
+</b></td>
+      </tr><tr><th scope="row">Central</th>
+        <td>
+          <b>108.3 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>107.5 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>52.9 min
+</b>
+          <span>33.3% F2
+</span>
+        </td><td>
+          <b>49.3 min
+</b>
+          <span>33.3% F2
+</span>
+        </td>
+        <td><b>-51%
+</b></td>
+      </tr><tr><th scope="row">South</th>
+        <td>
+          <b>109.4 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>107.5 min
+</b>
+          <span>0.0% F2
+</span>
+        </td><td>
+          <b>113.7 min
+</b>
+          <span>100.0% F2
+</span>
+        </td><td>
+          <b>112.8 min
+</b>
+          <span>100.0% F2
+</span>
+        </td>
+        <td><b>+6%
+</b></td>
+      </tr></tbody>
+    </table>
+  </div>
+  
+</section>
+<section class="block ghost-block">
+  <h2>Which trends survive the correction?</h2>
+  <p class="section-intro">Counts are site–species pairs. Apparent changes reflect the raw detections. Uncertain pairs have insufficient evidence to resolve the trend.</p>
+  <div class="headline-counts">
+    
+    <div class="trend-card genuine_loss" data-trend="genuine_loss"><b>183</b><span>Genuine loss</span></div>
+    
+    <div class="trend-card apparent_loss" data-trend="apparent_loss"><b>179</b><span>Apparent loss</span></div>
+    
+    <div class="trend-card apparent_gain" data-trend="apparent_gain"><b>214</b><span>Apparent gain</span></div>
+    
+    <div class="trend-card uncertain" data-trend="uncertain"><b>64</b><span>Uncertain</span></div>
+    
+  </div>
+  <div class="ghost-actions">
+    <a class="button" href="../ghost/species/">Explore species and sites</a>
+    <a class="button main" href="../ghost/plan/">See the field plan</a>
+  </div>
+</section>
+
+</main>
+</body>
+</html>

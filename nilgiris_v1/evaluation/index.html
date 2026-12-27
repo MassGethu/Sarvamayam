@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evaluation, Canopy</title>
+<meta name="description" content="Wildlife AI that admits when it doesn't know. Pick a photo or a sound and see what Canopy says.">
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="../../static/explorer/canopy.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="../../">Canopy</a>
+  <nav aria-label="Pages">
+    <a href="../../">Try it</a>
+    <a href="../../nilgiris_v1/">Overview</a>
+    <a href="../../nilgiris_v1/inspector/">Inspector</a>
+    <a href="../../nilgiris_v1/map/">Discovery map</a>
+    <a href="../../nilgiris_v1/evaluation/" aria-current="page">Evaluation</a>
+    
+    <a href="../../ghost/">The Ghost Population</a>
+  </nav>
+  
+</header>
+
+<main id="main" class="evaluation">
+
+<section class="lead"><h1>Evaluation results</h1><p>Held out of training: Cuon alpinus, Herpestes vitticollis, Leptocoma zeylonica, Orthotomus sutorius, Passer domesticus, Pycnonotus cafer, Raorchestes signatus, Spilopelia chinensis, Sus scrofa, Uperodon triangularis.</p></section>
+
+<section class="block" aria-labelledby="results-summary">
+  <h2 id="results-summary">Canopy vs the baseline</h2>
+  <p>Each pair shows <strong>Canopy / baseline</strong>. A lower rate of unfamiliar detections called known is better.</p>
+  
+  <h3>Main held-out split</h3>
+  <div class="scroll" tabindex="0" role="region" aria-label="Main held-out split">
+    <table>
+      <thead><tr><th scope="col">Input</th><th scope="col">Unfamiliar wrongly called known</th><th scope="col">Right species when accepted</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><strong>Sound</strong> · perch<br><span class="quiet">Confidence only</span></th>
+          <td class="num">0.189 / 0.297</td><td class="num">0.958 / 0.930</td></tr>
+      
+        <tr><th scope="row"><strong>Photos</strong> · bioclip<br><span class="quiet">Confidence only</span></th>
+          <td class="num">0.052 / 0.157</td><td class="num">0.983 / 0.960</td></tr>
+      </tbody>
+    </table>
+  </div>
+  
+  <h3>Held-out species rotation (E13) · mean across 5 folds</h3>
+  <div class="scroll" tabindex="0" role="region" aria-label="Held-out species rotation (E13)">
+    <table>
+      <thead><tr><th scope="col">Input</th><th scope="col">Unfamiliar wrongly called known</th><th scope="col">Right species when accepted</th></tr></thead>
+      <tbody>
+        <tr><th scope="row"><strong>Sound</strong> · perch<br><span class="quiet">Confidence only</span></th>
+          <td class="num">0.051 / 0.120</td><td class="num">0.967 / 0.943</td></tr>
+      
+        <tr><th scope="row"><strong>Photos</strong> · bioclip<br><span class="quiet">Confidence only</span></th>
+          <td class="num">0.058 / 0.219</td><td class="num">0.994 / 0.975</td></tr>
+      </tbody>
+    </table>
+  </div>
+  
+  <p>Canopy accepts fewer known animals when it refuses to name an animal it is unsure about.</p>
+</section>
+
+<section class="block experiment"><h2>Known recognition</h2><p class="quiet">E1</p>
+<h3>Sound <span class="quiet">768 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Always names a species</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.654</td><td class="num">0.763</td></tr><tr><td>Macro F1</td><td class="num">0.732</td><td class="num">0.731</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Species</th><th scope="col">Precision</th><th scope="col">Recall</th></tr></thead><tbody><tr><td>Acridotheres tristis</td><td class="num">1.000</td><td class="num">0.300</td></tr><tr><td>Acritillas indica</td><td class="num">1.000</td><td class="num">0.877</td></tr><tr><td>Centropus sinensis</td><td class="num">0.917</td><td class="num">0.688</td></tr><tr><td>Cyornis tickelliae</td><td class="num">0.934</td><td class="num">0.905</td></tr><tr><td>Dicrurus macrocercus</td><td class="num">1.000</td><td class="num">0.538</td></tr><tr><td>Dinopium benghalense</td><td class="num">1.000</td><td class="num">1.000</td></tr><tr><td>Halcyon smyrnensis</td><td class="num">1.000</td><td class="num">0.967</td></tr><tr><td>Merops orientalis</td><td class="num">1.000</td><td class="num">0.500</td></tr><tr><td>Motacilla maderaspatensis</td><td class="num">0.915</td><td class="num">0.819</td></tr><tr><td>Oriolus xanthornus</td><td class="num">1.000</td><td class="num">0.844</td></tr><tr><td>Prinia socialis</td><td class="num">0.969</td><td class="num">0.705</td></tr><tr><td>Psilopogon haemacephalus</td><td class="num">1.000</td><td class="num">0.867</td></tr><tr><td>Pycnonotus jocosus</td><td class="num">0.861</td><td class="num">0.738</td></tr><tr><td>Pycnonotus luteolus</td><td class="num">1.000</td><td class="num">0.326</td></tr><tr><td>Saxicola caprata</td><td class="num">not measured</td><td class="num">0.000</td></tr><tr><td>Spilornis cheela</td><td class="num">1.000</td><td class="num">0.292</td></tr></tbody></table></div></details>
+<h3>Photos <span class="quiet">865 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Always names a species</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.590</td><td class="num">0.769</td></tr><tr><td>Macro F1</td><td class="num">0.738</td><td class="num">0.766</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Species</th><th scope="col">Precision</th><th scope="col">Recall</th></tr></thead><tbody><tr><td>Acridotheres fuscus</td><td class="num">0.867</td><td class="num">0.464</td></tr><tr><td>Acridotheres tristis</td><td class="num">1.000</td><td class="num">0.519</td></tr><tr><td>Acritillas indica</td><td class="num">1.000</td><td class="num">0.552</td></tr><tr><td>Axis axis</td><td class="num">1.000</td><td class="num">0.690</td></tr><tr><td>Bos frontalis</td><td class="num">0.955</td><td class="num">0.808</td></tr><tr><td>Centropus sinensis</td><td class="num">1.000</td><td class="num">0.600</td></tr><tr><td>Clinotarsus curtipes</td><td class="num">0.857</td><td class="num">0.400</td></tr><tr><td>Cyornis tickelliae</td><td class="num">1.000</td><td class="num">0.682</td></tr><tr><td>Dicrurus macrocercus</td><td class="num">0.900</td><td class="num">0.450</td></tr><tr><td>Dinopium benghalense</td><td class="num">1.000</td><td class="num">0.455</td></tr><tr><td>Elephas maximus</td><td class="num">0.947</td><td class="num">0.750</td></tr><tr><td>Ghatixalus variabilis</td><td class="num">1.000</td><td class="num">0.667</td></tr><tr><td>Halcyon smyrnensis</td><td class="num">1.000</td><td class="num">0.483</td></tr><tr><td>Hemitragus hylocrius</td><td class="num">1.000</td><td class="num">0.700</td></tr><tr><td>Melursus ursinus</td><td class="num">1.000</td><td class="num">0.333</td></tr><tr><td>Merops orientalis</td><td class="num">1.000</td><td class="num">0.792</td></tr><tr><td>Micrixalus saxicola</td><td class="num">1.000</td><td class="num">1.000</td></tr><tr><td>Motacilla maderaspatensis</td><td class="num">1.000</td><td class="num">0.900</td></tr><tr><td>Muntiacus muntjak</td><td class="num">1.000</td><td class="num">0.889</td></tr><tr><td>Oriolus xanthornus</td><td class="num">1.000</td><td class="num">0.432</td></tr><tr><td>Panthera pardus</td><td class="num">1.000</td><td class="num">0.667</td></tr><tr><td>Panthera tigris</td><td class="num">1.000</td><td class="num">0.929</td></tr><tr><td>Pedostibes tuberculosus</td><td class="num">1.000</td><td class="num">0.706</td></tr><tr><td>Prinia socialis</td><td class="num">1.000</td><td class="num">0.762</td></tr><tr><td>Pseudophilautus wynaadensis</td><td class="num">0.909</td><td class="num">0.294</td></tr><tr><td>Psilopogon haemacephalus</td><td class="num">1.000</td><td class="num">0.667</td></tr><tr><td>Pycnonotus jocosus</td><td class="num">1.000</td><td class="num">0.625</td></tr><tr><td>Pycnonotus luteolus</td><td class="num">1.000</td><td class="num">0.815</td></tr><tr><td>Raorchestes akroparallagi</td><td class="num">1.000</td><td class="num">0.593</td></tr><tr><td>Raorchestes anili</td><td class="num">1.000</td><td class="num">0.143</td></tr><tr><td>Raorchestes ochlandrae</td><td class="num">1.000</td><td class="num">0.429</td></tr><tr><td>Raorchestes ponmudi</td><td class="num">1.000</td><td class="num">0.800</td></tr><tr><td>Rhacophorus lateralis</td><td class="num">1.000</td><td class="num">0.688</td></tr><tr><td>Rhacophorus malabaricus</td><td class="num">1.000</td><td class="num">0.581</td></tr><tr><td>Rusa unicolor</td><td class="num">0.917</td><td class="num">0.355</td></tr><tr><td>Saxicola caprata</td><td class="num">1.000</td><td class="num">0.500</td></tr><tr><td>Semnopithecus hypoleucos</td><td class="num">1.000</td><td class="num">0.190</td></tr><tr><td>Semnopithecus johnii</td><td class="num">1.000</td><td class="num">0.905</td></tr><tr><td>Semnopithecus priam</td><td class="num">1.000</td><td class="num">0.516</td></tr><tr><td>Spilornis cheela</td><td class="num">1.000</td><td class="num">0.929</td></tr></tbody></table></div></details>
+</section><section class="block experiment"><h2>Unknown detection</h2><p class="quiet">E2</p>
+<h3>Sound <span class="quiet">2197 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Confidence only</th></tr></thead><tbody><tr><td>AUROC</td><td class="num">0.801</td><td class="num">0.811</td></tr><tr><td>FPR at 95% TPR (lower is better)</td><td class="num">0.625</td><td class="num">0.539</td></tr><tr><td>Precision</td><td class="num">0.827</td><td class="num">0.835</td></tr><tr><td>Recall</td><td class="num">0.809</td><td class="num">0.703</td></tr><tr><td>F1</td><td class="num">0.818</td><td class="num">0.763</td></tr><tr><td>Unfamiliar wrongly called known (lower is better)</td><td class="num">0.189</td><td class="num">0.297</td></tr><tr><td>Right species when accepted</td><td class="num">0.958</td><td class="num">0.930</td></tr><tr><td>Known animals accepted as known</td><td class="num">0.682</td><td class="num">0.741</td></tr></tbody></table></div>
+
+
+
+<h3>Photos <span class="quiet">2065 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Confidence only</th></tr></thead><tbody><tr><td>AUROC</td><td class="num">0.818</td><td class="num">0.811</td></tr><tr><td>FPR at 95% TPR (lower is better)</td><td class="num">0.454</td><td class="num">0.350</td></tr><tr><td>Precision</td><td class="num">0.798</td><td class="num">0.810</td></tr><tr><td>Recall</td><td class="num">0.838</td><td class="num">0.843</td></tr><tr><td>F1</td><td class="num">0.817</td><td class="num">0.826</td></tr><tr><td>Unfamiliar wrongly called known (lower is better)</td><td class="num">0.052</td><td class="num">0.157</td></tr><tr><td>Right species when accepted</td><td class="num">0.983</td><td class="num">0.960</td></tr><tr><td>Known animals accepted as known</td><td class="num">0.600</td><td class="num">0.726</td></tr></tbody></table></div>
+
+
+
+<p>MSP uses its own per-space validation cutoff under the holdout false-acceptance cap.</p></section><section class="block experiment"><h2>Four category</h2><p class="quiet">E3</p>
+<h3>Sound <span class="quiet">2431 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Confidence only</th></tr></thead><tbody><tr><td>Macro F1</td><td class="num">0.611</td><td class="num">0.325</td></tr><tr><td>Misidentified known</td><td class="num">22</td><td class="num">40</td></tr></tbody></table></div>
+
+<details><summary>What each kind was called</summary><div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Really</th><th scope="col">Called known</th><th scope="col">Called unfamiliar</th><th scope="col">Called noise</th><th scope="col">Called ambiguous</th></tr></thead><tbody><tr><th scope="row">Known</th><td class="num">524</td><td class="num">242</td><td class="num">2</td><td class="num">0</td></tr><tr><th scope="row">Unfamiliar</th><td class="num">270</td><td class="num">1156</td><td class="num">3</td><td class="num">0</td></tr><tr><th scope="row">Noise</th><td class="num">0</td><td class="num">2</td><td class="num">232</td><td class="num">0</td></tr></tbody></table></div></details>
+
+<h3>Photos</h3>
+<p>Not measured: Need known, holdout and noise test decisions with available validation cutoffs.</p>
+
+
+<p>The headline covers the ordinary four-category test set. Noisy audio appears separately by SNR under degraded_audio.</p></section><section class="block experiment"><h2>Clustering</h2><p class="quiet">E7</p>
+<h3>Photos <span class="quiet">1005 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">K-means, told the species count</th></tr></thead><tbody><tr><td>ARI</td><td class="num">0.976</td><td class="num">0.465</td></tr><tr><td>NMI</td><td class="num">0.973</td><td class="num">0.704</td></tr><tr><td>Cluster purity</td><td class="num">0.993</td><td class="num">0.726</td></tr><tr><td>Share placed in a cluster</td><td class="num">0.593</td><td class="num">1.000</td></tr><tr><td>N clusters</td><td class="num">14</td><td class="num">10</td></tr><tr><td>N species</td><td class="num">10</td><td class="num">10</td></tr></tbody></table></div>
+
+
+
+<h3>Sound <span class="quiet">1156 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">K-means, told the species count</th></tr></thead><tbody><tr><td>ARI</td><td class="num">0.718</td><td class="num">0.775</td></tr><tr><td>NMI</td><td class="num">0.805</td><td class="num">0.762</td></tr><tr><td>Cluster purity</td><td class="num">0.965</td><td class="num">0.912</td></tr><tr><td>Share placed in a cluster</td><td class="num">0.650</td><td class="num">1.000</td></tr><tr><td>N clusters</td><td class="num">12</td><td class="num">5</td></tr><tr><td>N species</td><td class="num">5</td><td class="num">5</td></tr></tbody></table></div>
+
+
+
+<p>Headline uses the best-covered space by sample count. K-means receives the true species count only as an evaluation oracle.</p></section><section class="block experiment"><h2>Fewshot</h2><p class="quiet">E8</p>
+<h3>Photos, 1 example <span class="quiet">206245 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos, 1 example"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.691</td><td class="num">0.686</td></tr><tr><td>Known accuracy</td><td class="num">0.590</td><td class="num">0.590</td></tr><tr><td>N known</td><td class="num">86500</td><td class="num">86500</td></tr><tr><td>Other unknown rejection</td><td class="num">0.904</td><td class="num">0.948</td></tr><tr><td>N other unknown</td><td class="num">107996</td><td class="num">107996</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Photos, 1 example"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Cuon alpinus</td><td class="num">0.748</td><td class="num">1267</td></tr><tr><td>Herpestes vitticollis</td><td class="num">0.592</td><td class="num">903</td></tr><tr><td>Leptocoma zeylonica</td><td class="num">0.349</td><td class="num">1434</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.290</td><td class="num">1443</td></tr><tr><td>Passer domesticus</td><td class="num">0.483</td><td class="num">1328</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.402</td><td class="num">1374</td></tr><tr><td>Raorchestes signatus</td><td class="num">0.201</td><td class="num">792</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.732</td><td class="num">1153</td></tr><tr><td>Sus scrofa</td><td class="num">0.750</td><td class="num">1305</td></tr><tr><td>Uperodon triangularis</td><td class="num">0.281</td><td class="num">750</td></tr></tbody></table></div></details>
+<h3>Photos, 3 examples <span class="quiet">205757 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos, 3 examples"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.676</td><td class="num">0.687</td></tr><tr><td>Known accuracy</td><td class="num">0.590</td><td class="num">0.590</td></tr><tr><td>N known</td><td class="num">86500</td><td class="num">86500</td></tr><tr><td>Other unknown rejection</td><td class="num">0.861</td><td class="num">0.948</td></tr><tr><td>N other unknown</td><td class="num">107984</td><td class="num">107984</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Photos, 3 examples"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Cuon alpinus</td><td class="num">0.792</td><td class="num">1218</td></tr><tr><td>Herpestes vitticollis</td><td class="num">0.776</td><td class="num">862</td></tr><tr><td>Leptocoma zeylonica</td><td class="num">0.530</td><td class="num">1385</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.437</td><td class="num">1392</td></tr><tr><td>Passer domesticus</td><td class="num">0.629</td><td class="num">1278</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.604</td><td class="num">1330</td></tr><tr><td>Raorchestes signatus</td><td class="num">0.419</td><td class="num">739</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.762</td><td class="num">1111</td></tr><tr><td>Sus scrofa</td><td class="num">0.796</td><td class="num">1259</td></tr><tr><td>Uperodon triangularis</td><td class="num">0.620</td><td class="num">699</td></tr></tbody></table></div></details>
+<h3>Photos, 5 examples <span class="quiet">205248 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos, 5 examples"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.668</td><td class="num">0.689</td></tr><tr><td>Known accuracy</td><td class="num">0.590</td><td class="num">0.590</td></tr><tr><td>N known</td><td class="num">86500</td><td class="num">86500</td></tr><tr><td>Other unknown rejection</td><td class="num">0.842</td><td class="num">0.948</td></tr><tr><td>N other unknown</td><td class="num">107962</td><td class="num">107962</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Photos, 5 examples"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Cuon alpinus</td><td class="num">0.795</td><td class="num">1161</td></tr><tr><td>Herpestes vitticollis</td><td class="num">0.760</td><td class="num">828</td></tr><tr><td>Leptocoma zeylonica</td><td class="num">0.553</td><td class="num">1332</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.515</td><td class="num">1348</td></tr><tr><td>Passer domesticus</td><td class="num">0.656</td><td class="num">1233</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.644</td><td class="num">1280</td></tr><tr><td>Raorchestes signatus</td><td class="num">0.469</td><td class="num">685</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.770</td><td class="num">1071</td></tr><tr><td>Sus scrofa</td><td class="num">0.820</td><td class="num">1209</td></tr><tr><td>Uperodon triangularis</td><td class="num">0.655</td><td class="num">639</td></tr></tbody></table></div></details>
+<h3>Sound, 1 example <span class="quiet">109139 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound, 1 example"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.679</td><td class="num">0.653</td></tr><tr><td>Known accuracy</td><td class="num">0.654</td><td class="num">0.654</td></tr><tr><td>N known</td><td class="num">38400</td><td class="num">38400</td></tr><tr><td>Other unknown rejection</td><td class="num">0.801</td><td class="num">0.811</td></tr><tr><td>N other unknown</td><td class="num">57124</td><td class="num">57124</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Sound, 1 example"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Leptocoma zeylonica</td><td class="num">0.159</td><td class="num">3980</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.277</td><td class="num">3819</td></tr><tr><td>Passer domesticus</td><td class="num">0.622</td><td class="num">1481</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.083</td><td class="num">3155</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.491</td><td class="num">1180</td></tr></tbody></table></div></details>
+<h3>Sound, 3 examples <span class="quiet">107571 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound, 3 examples"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.709</td><td class="num">0.660</td></tr><tr><td>Known accuracy</td><td class="num">0.654</td><td class="num">0.654</td></tr><tr><td>N known</td><td class="num">38400</td><td class="num">38400</td></tr><tr><td>Other unknown rejection</td><td class="num">0.797</td><td class="num">0.810</td></tr><tr><td>N other unknown</td><td class="num">56848</td><td class="num">56848</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Sound, 3 examples"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Leptocoma zeylonica</td><td class="num">0.431</td><td class="num">3712</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.514</td><td class="num">3642</td></tr><tr><td>Passer domesticus</td><td class="num">0.927</td><td class="num">1210</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.238</td><td class="num">2837</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.777</td><td class="num">922</td></tr></tbody></table></div></details>
+<h3>Sound, 5 examples <span class="quiet">105725 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound, 5 examples"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">No new class</th></tr></thead><tbody><tr><td>Query accuracy</td><td class="num">0.718</td><td class="num">0.669</td></tr><tr><td>Known accuracy</td><td class="num">0.654</td><td class="num">0.654</td></tr><tr><td>N known</td><td class="num">38400</td><td class="num">38400</td></tr><tr><td>Other unknown rejection</td><td class="num">0.792</td><td class="num">0.810</td></tr><tr><td>N other unknown</td><td class="num">56478</td><td class="num">56478</td></tr><tr><td>Known accuracy change</td><td class="num">0.000</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+<details><summary>By species</summary><div class="scroll" tabindex="0" role="region" aria-label="Sound, 5 examples"><table><thead><tr><th scope="col">Species</th><th scope="col">Recall</th><th scope="col">N</th></tr></thead><tbody><tr><td>Leptocoma zeylonica</td><td class="num">0.594</td><td class="num">3463</td></tr><tr><td>Orthotomus sutorius</td><td class="num">0.604</td><td class="num">3364</td></tr><tr><td>Passer domesticus</td><td class="num">0.934</td><td class="num">773</td></tr><tr><td>Pycnonotus cafer</td><td class="num">0.320</td><td class="num">2557</td></tr><tr><td>Spilopelia chinensis</td><td class="num">0.770</td><td class="num">690</td></tr></tbody></table></div></details>
+<p>Counts are episode-query units. Each episode excludes every support group across all query labels.</p></section><section class="block experiment"><h2>Prioritisation</h2><p class="quiet">E9</p>
+<h3>Sound <span class="quiet">854 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Lowest confidence</th><th scope="col">Random</th></tr></thead><tbody><tr><td>Precision at 3</td><td class="num">0.667</td><td class="num">0.667</td><td class="num">1.000</td></tr><tr><td>Precision at 5</td><td class="num">0.800</td><td class="num">0.800</td><td class="num">1.000</td></tr><tr><td>Precision at 10</td><td class="num">0.800</td><td class="num">0.800</td><td class="num">0.800</td></tr><tr><td>Mean rank (lower is better)</td><td class="num">8.182</td><td class="num">7.909</td><td class="num">6.909</td></tr><tr><td>N cases</td><td class="num">17</td><td class="num">17</td><td class="num">17</td></tr></tbody></table></div>
+
+
+
+<h3>Photos <span class="quiet">628 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Lowest confidence</th><th scope="col">Random</th></tr></thead><tbody><tr><td>Precision at 3</td><td class="num">1.000</td><td class="num">0.333</td><td class="num">0.333</td></tr><tr><td>Precision at 5</td><td class="num">0.800</td><td class="num">0.600</td><td class="num">0.400</td></tr><tr><td>Precision at 10</td><td class="num">0.800</td><td class="num">0.700</td><td class="num">0.500</td></tr><tr><td>Mean rank (lower is better)</td><td class="num">8.250</td><td class="num">9.083</td><td class="num">11.167</td></tr><tr><td>N cases</td><td class="num">18</td><td class="num">18</td><td class="num">18</td></tr></tbody></table></div>
+
+
+
+<p>A case is relevant when a majority of its labelled test-side members are held-out. Rankings cap k at available cases.</p></section><section class="block experiment"><h2>Noise resilience</h2><p class="quiet">E4</p>
+<h3>Animal against noise: +20 dB <span class="quiet">69 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Animal against noise: +20 dB"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Without the noise check</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.768</td><td class="num">0.768</td></tr><tr><td>Right species, or says it is unsure</td><td class="num">0.768</td><td class="num">0.768</td></tr><tr><td>Wrong species (lower is better)</td><td class="num">0.000</td><td class="num">0.000</td></tr></tbody></table></div>
+
+
+
+<h3>Animal against noise: +10 dB <span class="quiet">69 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Animal against noise: +10 dB"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Without the noise check</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.681</td><td class="num">0.696</td></tr><tr><td>Right species, or says it is unsure</td><td class="num">0.681</td><td class="num">0.696</td></tr><tr><td>Wrong species (lower is better)</td><td class="num">0.000</td><td class="num">0.000</td></tr></tbody></table></div>
+
+
+
+<h3>Animal against noise: +5 dB <span class="quiet">69 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Animal against noise: +5 dB"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Without the noise check</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.667</td><td class="num">0.696</td></tr><tr><td>Right species, or says it is unsure</td><td class="num">0.667</td><td class="num">0.696</td></tr><tr><td>Wrong species (lower is better)</td><td class="num">0.000</td><td class="num">0.000</td></tr></tbody></table></div>
+
+
+
+<h3>Animal against noise: +0 dB <span class="quiet">69 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Animal against noise: +0 dB"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Without the noise check</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.594</td><td class="num">0.638</td></tr><tr><td>Right species, or says it is unsure</td><td class="num">0.594</td><td class="num">0.638</td></tr><tr><td>Wrong species (lower is better)</td><td class="num">0.000</td><td class="num">0.000</td></tr></tbody></table></div>
+
+
+
+<h3>Animal against noise: -5 dB <span class="quiet">69 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Animal against noise: -5 dB"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Without the noise check</th></tr></thead><tbody><tr><td>Right species</td><td class="num">0.609</td><td class="num">0.638</td></tr><tr><td>Right species, or says it is unsure</td><td class="num">0.609</td><td class="num">0.638</td></tr><tr><td>Wrong species (lower is better)</td><td class="num">0.000</td><td class="num">0.000</td></tr></tbody></table></div>
+
+
+
+<p>Headline is the lowest available target SNR. Each mixed clip gets one verdict. Intervals resample original source recording groups.</p></section><section class="block experiment"><h2>Overlap</h2><p class="quiet">E11</p>
+<h3> <span class="quiet">100 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label=""><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">One species per recording</th></tr></thead><tbody><tr><td>Both species found</td><td class="num">0.160</td><td class="num">0.000</td></tr><tr><td>At least one species found</td><td class="num">0.840</td><td class="num">0.940</td></tr></tbody></table></div>
+
+
+
+<p>Species are collected across accepted windows. The baseline chooses one clip-level argmax. Pairs linked by any shared original recording group are resampled together.</p></section><section class="block experiment"><h2>Holdout rotation</h2><p class="quiet">E13</p>
+<h3>Sound <span class="quiet">10990 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Sound"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Confidence only</th></tr></thead><tbody><tr><td>Macro F1</td><td class="num">0.663</td><td class="num">not measured</td></tr><tr><td>AUROC</td><td class="num">0.803</td><td class="num">0.853</td></tr><tr><td>Unfamiliar wrongly called known (lower is better)</td><td class="num">0.051</td><td class="num">0.120</td></tr><tr><td>Unfamiliar wrongly called known, worst fold</td><td class="num">0.094</td><td class="num">0.185</td></tr><tr><td>Right species when accepted</td><td class="num">0.967</td><td class="num">0.943</td></tr><tr><td>Known animals accepted as known</td><td class="num">0.620</td><td class="num">0.710</td></tr><tr><td>Cluster purity</td><td class="num">0.879</td><td class="num">not measured</td></tr><tr><td>ARI</td><td class="num">0.481</td><td class="num">not measured</td></tr><tr><td>ARI, worst fold</td><td class="num">0.089</td><td class="num">not measured</td></tr><tr><td>Share placed in a cluster</td><td class="num">0.738</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+
+<h3>Photos <span class="quiet">11075 tested</span></h3>
+<div class="scroll" tabindex="0" role="region" aria-label="Photos"><table><thead><tr><th scope="col">Measure</th><th scope="col">Canopy</th><th scope="col">Confidence only</th></tr></thead><tbody><tr><td>Macro F1</td><td class="num">0.687</td><td class="num">not measured</td></tr><tr><td>AUROC</td><td class="num">0.824</td><td class="num">0.790</td></tr><tr><td>Unfamiliar wrongly called known (lower is better)</td><td class="num">0.058</td><td class="num">0.219</td></tr><tr><td>Unfamiliar wrongly called known, worst fold</td><td class="num">0.095</td><td class="num">0.319</td></tr><tr><td>Right species when accepted</td><td class="num">0.994</td><td class="num">0.975</td></tr><tr><td>Known animals accepted as known</td><td class="num">0.580</td><td class="num">0.714</td></tr><tr><td>Cluster purity</td><td class="num">0.980</td><td class="num">not measured</td></tr><tr><td>ARI</td><td class="num">0.943</td><td class="num">not measured</td></tr><tr><td>ARI, worst fold</td><td class="num">0.931</td><td class="num">not measured</td></tr><tr><td>Share placed in a cluster</td><td class="num">0.574</td><td class="num">not measured</td></tr></tbody></table></div>
+
+
+
+<p>Mean over 5 folds. Each species with enough files is hidden from training once. Settings were chosen on the main validation split, not on these folds. Always naming a species has a macro-F1 of 0.737 for audio and 0.760 for image.</p></section>
+<section class="block"><h2>What to keep in mind</h2><ul><li>Held-out species and older files may appear in pretrained model training data.</li><li>Intervals resample observation groups while keeping fitted models and cluster assignments fixed.</li></ul></section>
+<p class="block quiet">Written 2026-12-22T09:49:56.473524+00:00, code version 235416c5f66ab43ae9d1ea29af996297373038d0.</p>
+
+</main>
+<footer class="demo-foot"><p>These are saved results from the real models. Nothing is running live here.</p><p><a href="https://github.com/MassGethu/Sarvamayam">Code on GitHub</a> <a href="../../credits/">Photo and sound credits</a></p></footer>
+
+</body>
+</html>
